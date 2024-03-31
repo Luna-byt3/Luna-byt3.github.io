@@ -8,3 +8,4 @@ The changes below are grouped by date.
 - 2024-01-28: collect notebook entries for january.
 - 2024-02-02: preserve spaces in filenames.
 - 2024-02-29: collect notebook entries for february.
+- 2024-03-31: collect notebook entries for march.
