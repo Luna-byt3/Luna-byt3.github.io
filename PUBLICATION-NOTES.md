@@ -10,3 +10,4 @@ The changes below are grouped by date.
 - 2024-02-29: collect notebook entries for february.
 - 2024-03-31: collect notebook entries for march.
 - 2024-04-02: accept a directory argument.
+- 2024-04-28: collect notebook entries for april.
