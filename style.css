@@ -1,3 +1,4 @@
-body { max-width: 44rem; margin: 2rem auto; padding: 0 1rem; font: 15px/1.6 monospace; }
-.notice { border: 1px solid #888; padding: .8rem; }
-article { margin-bottom: 1.5rem; }
+body { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; background: #14161c; color: #d7dae0; font: 15px/1.65 monospace; }
+a { color: #9ebaf3; }
+.notice { border-left: 2px solid #8993a3; padding-left: 1rem; color: #b0b7c3; }
+article { border-bottom: 1px solid #333; padding: .5rem 0; }
