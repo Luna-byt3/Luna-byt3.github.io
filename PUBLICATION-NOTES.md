@@ -21,3 +21,4 @@ The changes below are grouped by date.
 - 2024-12-12: local static page and stylesheet experiment.
 - 2024-12-28: collect notebook entries for december.
 - 2025-01-30: collect notebook entries for january.
+- 2025-02-28: collect notebook entries for february.
