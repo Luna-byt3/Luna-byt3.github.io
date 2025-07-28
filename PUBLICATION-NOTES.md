@@ -26,3 +26,4 @@ The changes below are grouped by date.
 - 2025-04-28: collect notebook entries for april.
 - 2025-05-31: collect notebook entries for may.
 - 2025-06-27: collect notebook entries for june.
+- 2025-07-28: collect notebook entries for july.
