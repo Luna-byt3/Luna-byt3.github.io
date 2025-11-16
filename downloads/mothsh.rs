@@ -6,6 +6,11 @@ fn main() {
         io::stdout().flush().unwrap();
         line.clear();
         if io::stdin().read_line(&mut line).unwrap() == 0 { break; }
-        if line.trim() == "exit" { break; }
+        match line.split_whitespace().next() {
+            Some("exit") => break,
+            Some("pwd") => println!("{}", std::env::current_dir().unwrap().display()),
+            Some(_) => eprintln!("unknown builtin"),
+            None => (),
+        }
     }
 }
