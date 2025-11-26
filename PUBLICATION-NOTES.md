@@ -32,3 +32,4 @@ The changes below are grouped by date.
 - 2025-09-28: collect notebook entries for september.
 - 2025-10-30: collect notebook entries for october.
 - 2025-11-16: add current-directory builtin to mothsh.
+- 2025-11-26: collect notebook entries for november.
