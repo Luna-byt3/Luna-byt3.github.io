@@ -36,3 +36,4 @@ The changes below are grouped by date.
 - 2025-12-04: collect text-helper and generator experiments.
 - 2025-12-31: collect notebook entries for december.
 - 2026-01-29: collect notebook entries for january.
+- 2026-02-28: collect notebook entries for february.
