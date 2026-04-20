@@ -38,3 +38,4 @@ The changes below are grouped by date.
 - 2026-01-29: collect notebook entries for january.
 - 2026-02-28: collect notebook entries for february.
 - 2026-03-29: collect notebook entries for march.
+- 2026-04-20: add three-line system information tool.
