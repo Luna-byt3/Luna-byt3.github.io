@@ -40,3 +40,4 @@ The changes below are grouped by date.
 - 2026-03-29: collect notebook entries for march.
 - 2026-04-20: add three-line system information tool.
 - 2026-04-29: collect notebook entries for april.
+- 2026-05-02: validate directory-listing input and handle empty globs.
