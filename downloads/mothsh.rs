@@ -3,14 +3,21 @@ fn main() {
     let mut line = String::new();
     loop {
         print!("moth> ");
-        io::stdout().flush().unwrap();
+        if io::stdout().flush().is_err() { break; }
         line.clear();
-        if io::stdin().read_line(&mut line).unwrap() == 0 { break; }
-        match line.split_whitespace().next() {
-            Some("exit") => break,
-            Some("pwd") => println!("{}", std::env::current_dir().unwrap().display()),
-            Some(_) => eprintln!("unknown builtin"),
-            None => (),
+        match io::stdin().read_line(&mut line) {
+            Ok(0) | Err(_) => break,
+            Ok(_) => {}
+        }
+        match line.trim() {
+            "" => {},
+            "exit" => break,
+            "help" => println!("help pwd exit"),
+            "pwd" => match std::env::current_dir() {
+                Ok(path) => println!("{}", path.display()),
+                Err(e) => eprintln!("{e}"),
+            },
+            _ => eprintln!("unknown builtin"),
         }
     }
 }

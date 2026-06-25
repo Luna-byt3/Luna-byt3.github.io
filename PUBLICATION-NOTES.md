@@ -42,3 +42,4 @@ The changes below are grouped by date.
 - 2026-04-29: collect notebook entries for april.
 - 2026-05-02: validate directory-listing input and handle empty globs.
 - 2026-05-30: collect notebook entries for may.
+- 2026-06-25: handle shell input and builtin errors.
