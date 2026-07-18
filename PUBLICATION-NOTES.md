@@ -44,3 +44,4 @@ The changes below are grouped by date.
 - 2026-05-30: collect notebook entries for may.
 - 2026-06-25: handle shell input and builtin errors.
 - 2026-06-29: collect notebook entries for june.
+- 2026-07-18: initial integer-only Vesper lexer.
