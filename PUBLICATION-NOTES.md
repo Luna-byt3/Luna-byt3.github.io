@@ -46,3 +46,4 @@ The changes below are grouped by date.
 - 2026-06-29: collect notebook entries for june.
 - 2026-07-18: initial integer-only Vesper lexer.
 - 2026-07-29: collect notebook entries for july.
+- 2026-08-29: collect notebook entries for august.
