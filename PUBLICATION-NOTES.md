@@ -49,3 +49,4 @@ The changes below are grouped by date.
 - 2026-08-29: collect notebook entries for august.
 - 2026-09-04: add freestanding object-file exercise.
 - 2026-09-29: collect notebook entries for september.
+- 2026-10-29: collect notebook entries for october.
