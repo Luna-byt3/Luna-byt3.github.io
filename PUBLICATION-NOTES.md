@@ -50,3 +50,4 @@ The changes below are grouped by date.
 - 2026-09-04: add freestanding object-file exercise.
 - 2026-09-29: collect notebook entries for september.
 - 2026-10-29: collect notebook entries for october.
+- 2026-11-27: record an interruption of home-hosting experiment.
