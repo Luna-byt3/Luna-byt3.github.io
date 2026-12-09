@@ -5,3 +5,5 @@ Static files for GitHub Pages. No build step. Publish the contents of this direc
 Version 0.9.0-alpha. Additional small tools are standalone local examples, and the low-level notes are personal study notes rather than reference documentation.
 
 Garden links are reciprocal. The offline archive excludes itself. The avatar is the supplied illustration with a transparent background. Performance figures are local file sizes, not network measurements. Vesper is a lexer experiment, not a complete language.
+
+Seasonal decoration uses CSS only. Snow is the default; the page-local switch offers sakura or off. Reduced-motion and print modes disable it.

@@ -2,6 +2,11 @@ luna / site index
 
 command not found — 404.html
 a note on generated software — ai.html
+animation / viewing notes — anime-notes.html
+animation / positions — anime-positions.html
+animation / selected works — anime-shelf.html
+animation / unfinished shelf — anime-watch.html
+animation / a few notes — anime.html
 architecture decisions — architecture.html
 blank — blank.html
 changelog — changelog.html
@@ -24,6 +29,7 @@ ideas / not a roadmap — ideas.html
 towards a known state — impermanence.html
 luna's little corner of the internet ~ — index.html
 ~/www / operations — infrastructure.html
+journal — journal.html
 against unnecessary abstractions — journal/abstraction.html
 reconsidering memory allocation — journal/allocation.html
 against the commodification of attention — journal/attention.html
@@ -51,7 +57,6 @@ on the accumulation of state — journal/state.html
 the size of a program — journal/suckless.html
 on automatic updates — journal/updates.html
 a small virtual machine — journal/uxn.html
-journal — journal.html
 languages / notes on taste — languages.html
 directory conventions — layout.html
 on licensing — licensing.html
@@ -65,6 +70,7 @@ offline edition — offline.html
 operations log — operations.html
 reading room / papers and essays — papers.html
 weight of a document — performance.html
+~/src — projects.html
 littlefetch — projects/fetch.html
 kuro — projects/kuro.html
 lunalib — projects/lunalib.html
@@ -76,7 +82,6 @@ tinykernel — projects/tinykernel.html
 vesper / grammar draft — projects/vesper-grammar.html
 vesper / design notes — projects/vesper-spec.html
 vesper / a small language — projects/vesper.html
-~/src — projects.html
 a smaller network — protocols.html
 questions i keep returning to — questions.html
 commonplace book — quotes.html
@@ -88,6 +93,7 @@ site index — sitemap.html
 / pages — slash.html
 today i learned — til.html
 /uses — uses.html
+~/notes — wiki.html
 assembly / first notes — wiki/assembly.html
 boot process — wiki/boot.html
 c notes — wiki/c.html
@@ -103,5 +109,4 @@ rust notes — wiki/rust.html
 security notes — wiki/security.html
 tmux notes — wiki/tmux.html
 vim motions — wiki/vim.html
-~/notes — wiki.html
 an intentional workflow — workflow.html

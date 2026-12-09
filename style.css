@@ -7,3 +7,35 @@ body{max-width:850px;margin-top:24px;font-family:monospace;font-size:13px}h1{fon
 
 .layout{display:grid;grid-template-columns:175px minmax(0,1fr);gap:23px}.side{border-right:1px solid var(--line);padding-right:14px}.side a{display:block;padding:2px 0}.side h3{font-size:12px;color:var(--dim);margin:18px 0 5px}.avatar{width:64px;height:64px;float:right;margin:0 0 10px 15px;border:1px solid var(--line)}.crumb{font-size:12px;color:var(--dim)}.entry+ .entry{border-top:1px dotted var(--line)}.kv{width:100%;border-collapse:collapse}.kv th,.kv td{text-align:left;vertical-align:top;border-bottom:1px dotted var(--line);padding:6px 8px}.kv th{font-weight:normal;color:var(--cyan);width:35%}.term pre,.snippet{white-space:pre-wrap;overflow-wrap:anywhere}.snippet{border:1px solid var(--line);background:var(--panel);padding:12px;color:var(--green)}.badge img{max-width:100%;height:auto}.badge:has(img){border:0}.side .tiny{font-size:11px;color:var(--dim)}.indexgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.indexgrid a{display:block}.note{border-left:2px solid var(--line);padding-left:12px;color:var(--dim)}.small{font-size:12px}.todo{color:var(--orange)}.badge{font-size:9px}body{max-width:970px} @media(max-width:650px){.layout{display:block}.side{border-right:0;border-bottom:1px solid var(--line);padding:0 0 12px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:4px 12px}.side h3{width:100%;margin:6px 0 0}.side a{display:inline-block}.side .tiny{display:none}.indexgrid{grid-template-columns:1fr}}
 .avatar{width:104px;height:auto;max-height:170px;object-fit:contain;border:0;float:right;margin:0 0 10px 15px}.maturity{font-size:12px;color:var(--green);border-left:2px solid var(--line);padding-left:8px}.maturity a{color:var(--link)}
+
+/* seasonal decoration; the document itself remains independent of it */
+.season-control{display:flex;align-items:center;flex-wrap:wrap;gap:4px 11px;border:0;padding:0;margin:0 0 8px;color:var(--dim);font-size:11px}
+.season-control legend{float:left;margin-right:12px;padding:0;color:var(--dim)}
+.season-control label{cursor:pointer;white-space:nowrap}.season-control input{margin:0;vertical-align:middle;accent-color:var(--link)}
+@media screen and (prefers-reduced-motion:no-preference){
+  body:has(.season-control input[value="snow"]:checked)::before,
+  body:has(.season-control input[value="snow"]:checked)::after,
+  body:has(.season-control input[value="sakura"]:checked)::before,
+  body:has(.season-control input[value="sakura"]:checked)::after{
+    content:"";position:fixed;inset:0;z-index:5;pointer-events:none;
+    background-repeat:repeat;background-size:var(--weather-x) var(--weather-y);
+    opacity:.62;mask-image:linear-gradient(90deg,#000 0%,#0008 28%,#0004 50%,#0008 72%,#000 100%);
+    animation:season-fall var(--weather-duration) linear infinite;
+  }
+  body::before{--weather-x:310px;--weather-y:480px;--weather-duration:24s}
+  body::after{--weather-x:430px;--weather-y:640px;--weather-duration:37s}
+  body:has(.season-control input[value="snow"]:checked)::before{
+    background-image:radial-gradient(circle at 17% 8%,#e5eaf9 0 1px,transparent 2px),radial-gradient(circle at 70% 19%,#d6e2f7 0 1.3px,transparent 2.5px),radial-gradient(circle at 44% 46%,#e5eaf9 0 1px,transparent 2px),radial-gradient(circle at 91% 68%,#dde4f2 0 1.5px,transparent 2.6px),radial-gradient(circle at 10% 84%,#e5eaf9 0 1.2px,transparent 2.2px);
+  }
+  body:has(.season-control input[value="snow"]:checked)::after{
+    background-image:radial-gradient(circle at 34% 13%,#c6d4f4 0 1.8px,transparent 3px),radial-gradient(circle at 82% 39%,#eef0fc 0 2px,transparent 3.5px),radial-gradient(circle at 13% 54%,#d2def8 0 1.5px,transparent 2.8px),radial-gradient(circle at 61% 87%,#e8eaf9 0 1.8px,transparent 3px);
+  }
+  body:has(.season-control input[value="sakura"]:checked)::before{
+    background-image:radial-gradient(ellipse 3px 6px at 17% 8%,#f0a9ca 0 70%,transparent 100%),radial-gradient(ellipse 5px 2.5px at 70% 19%,#e3a3c5 0 70%,transparent 100%),radial-gradient(ellipse 3px 5px at 44% 46%,#f5c5d8 0 70%,transparent 100%),radial-gradient(ellipse 4px 2.5px at 91% 68%,#dba3cd 0 70%,transparent 100%),radial-gradient(ellipse 2.5px 4px at 10% 84%,#edb3cc 0 70%,transparent 100%);
+  }
+  body:has(.season-control input[value="sakura"]:checked)::after{
+    background-image:radial-gradient(ellipse 5px 3px at 34% 13%,#f5c2dc 0 70%,transparent 100%),radial-gradient(ellipse 3.5px 6px at 82% 39%,#e7a1c8 0 70%,transparent 100%),radial-gradient(ellipse 4px 2.5px at 13% 54%,#e4b0cf 0 70%,transparent 100%),radial-gradient(ellipse 3px 5px at 61% 87%,#f6bad1 0 70%,transparent 100%);
+  }
+  @keyframes season-fall{from{background-position:0 0}to{background-position:var(--weather-x) var(--weather-y)}}
+}
+@media (prefers-reduced-motion:reduce),print{.season-control{display:none}html{scroll-behavior:auto}}
