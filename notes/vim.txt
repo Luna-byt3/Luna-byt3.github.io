@@ -1,0 +1,10 @@
+vim notes
+---------
+ciw      change inner word
+di(      delete inside parentheses
+gg       top of file
+G        bottom of file
+%        matching delimiter
+:earlier 5m
+
+need to practice text objects instead of using visual mode all the time.
