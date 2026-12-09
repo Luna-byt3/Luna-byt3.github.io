@@ -1,74 +1,107 @@
 luna / site index
 
-404.html  command not found
-architecture.html  architecture decisions
-changelog.html  changelog
-colophon.html  colophon
-compatibility.html  compatibility policy
-contact.html  contact / keys
-dotfiles.html  dotfiles
-faq.html  frequently asked questions
-feed.html  subscribe / atom
-hosting.html  owning the infrastructure
-index.html  luna's little corner of the internet ~
-infrastructure.html  ~/www / operations
-journal/abstraction.html  against unnecessary abstractions
-journal/attention.html  against the commodification of attention
-journal/convenience.html  the cost of convenience
-journal/dijkstra.html  dijkstra was right
-journal/editors.html  why your editor matters
-journal/games.html  on games that resist you
-journal/kernel-0.html  writing my own kernel — part 0
-journal/machine.html  on being close to the machine
-journal/manpages.html  reading the manual first
-journal/neovim.html  on leaving vscode for neovim
-journal/nixos.html  moving to nixos: on reproducibility
-journal/personal-web.html  the internet as a place
-journal/physical-media.html  in defense of keeping files
-journal/plain-text.html  the quiet beauty of plain text
-journal/platforms.html  slowly leaving proprietary platforms
-journal/relearning.html  relearning how to use a computer
-journal/small-tools.html  software should be boring
-journal/updates.html  on automatic updates
-journal.html  journal
-layout.html  directory conventions
-licensing.html  on licensing
-links.html  links
-manifesto.html  some notes on software
-media.html  media shelf
-now.html  /now
-operations.html  operations log
-projects/fetch.html  littlefetch
-projects/kuro.html  kuro
-projects/lunalib.html  lunalib
-projects/mothsh.html  mothsh
-projects/murmur.html  murmur
-projects/nocturne.html  nocturne
-projects/still.html  still
-projects/tinykernel.html  tinykernel
-projects.html  ~/src
-protocols.html  a smaller network
-quotes.html  commonplace book
-reading.html  reading log
-rice.html  desktop / rice
-roadmap.html  roadmap
-security.html  security notes / www
-sitemap.html  site index
-uses.html  /uses
-wiki/assembly.html  assembly / first notes
-wiki/boot.html  boot process
-wiki/c.html  c notes
-wiki/compiler.html  compiler notes
-wiki/debugger.html  gdb / things to learn
-wiki/git.html  git mental model
-wiki/linux.html  linux notes
-wiki/memory.html  memory / mental model
-wiki/network.html  networking notes
-wiki/nix.html  nix notes
-wiki/proofs.html  correctness / proof notes
-wiki/rust.html  rust notes
-wiki/security.html  security notes
-wiki/tmux.html  tmux notes
-wiki/vim.html  vim motions
-wiki.html  ~/notes
-workflow.html  an intentional workflow
+command not found — 404.html
+a note on generated software — ai.html
+architecture decisions — architecture.html
+blank — blank.html
+changelog — changelog.html
+colophon — colophon.html
+compatibility policy — compatibility.html
+other ways to compute — computing.html
+contact / keys — contact.html
+default applications — defaults.html
+dotfiles — dotfiles.html
+corrections to my notes — errata.html
+experiments / lab notes — experiments.html
+frequently asked questions — faq.html
+subscribe / atom — feed.html
+~/garden — garden.html
+words i am working with — glossary.html
+hardware / longevity — hardware.html
+small hills — hills.html
+owning the infrastructure — hosting.html
+ideas / not a roadmap — ideas.html
+towards a known state — impermanence.html
+luna's little corner of the internet ~ — index.html
+~/www / operations — infrastructure.html
+against unnecessary abstractions — journal/abstraction.html
+reconsidering memory allocation — journal/allocation.html
+against the commodification of attention — journal/attention.html
+the cost of convenience — journal/convenience.html
+dijkstra was right — journal/dijkstra.html
+why your editor matters — journal/editors.html
+a preference for plain text — journal/email.html
+on games that resist you — journal/games.html
+writing my own kernel — part 0 — journal/kernel-0.html
+on choosing a language — journal/language.html
+on being close to the machine — journal/machine.html
+reading the manual first — journal/manpages.html
+on leaving vscode for neovim — journal/neovim.html
+moving to nixos: on reproducibility — journal/nixos.html
+the weight of a document — journal/page-weight.html
+a computer is not a consumable — journal/perma.html
+the internet as a place — journal/personal-web.html
+in defense of keeping files — journal/physical-media.html
+the quiet beauty of plain text — journal/plain-text.html
+the elegance of plan 9 — journal/plan9.html
+slowly leaving proprietary platforms — journal/platforms.html
+relearning how to use a computer — journal/relearning.html
+software should be boring — journal/small-tools.html
+on the accumulation of state — journal/state.html
+the size of a program — journal/suckless.html
+on automatic updates — journal/updates.html
+a small virtual machine — journal/uxn.html
+journal — journal.html
+languages / notes on taste — languages.html
+directory conventions — layout.html
+on licensing — licensing.html
+links — links.html
+correspondence preferences — mail.html
+some notes on software — manifesto.html
+media shelf — media.html
+things i would rather avoid — nope.html
+/now — now.html
+offline edition — offline.html
+operations log — operations.html
+reading room / papers and essays — papers.html
+weight of a document — performance.html
+littlefetch — projects/fetch.html
+kuro — projects/kuro.html
+lunalib — projects/lunalib.html
+mothsh — projects/mothsh.html
+murmur — projects/murmur.html
+nocturne — projects/nocturne.html
+still — projects/still.html
+tinykernel — projects/tinykernel.html
+vesper / grammar draft — projects/vesper-grammar.html
+vesper / design notes — projects/vesper-spec.html
+vesper / a small language — projects/vesper.html
+~/src — projects.html
+a smaller network — protocols.html
+questions i keep returning to — questions.html
+commonplace book — quotes.html
+reading log — reading.html
+desktop / rice — rice.html
+roadmap — roadmap.html
+security notes / www — security.html
+site index — sitemap.html
+/ pages — slash.html
+today i learned — til.html
+/uses — uses.html
+assembly / first notes — wiki/assembly.html
+boot process — wiki/boot.html
+c notes — wiki/c.html
+compiler notes — wiki/compiler.html
+gdb / things to learn — wiki/debugger.html
+git mental model — wiki/git.html
+linux notes — wiki/linux.html
+memory / mental model — wiki/memory.html
+networking notes — wiki/network.html
+nix notes — wiki/nix.html
+correctness / proof notes — wiki/proofs.html
+rust notes — wiki/rust.html
+security notes — wiki/security.html
+tmux notes — wiki/tmux.html
+vim motions — wiki/vim.html
+~/notes — wiki.html
+an intentional workflow — workflow.html

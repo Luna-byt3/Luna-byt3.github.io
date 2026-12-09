@@ -9,6 +9,114 @@
   <link href="feed.xml" rel="self" type="application/atom+xml" />
   <link href="journal.html" rel="alternate" type="text/html" />
   <entry>
+    <title>the elegance of plan 9</title>
+    <id>urn:uuid:1f1d34cc-e6e2-5ebf-9901-7246ef01e33a</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/plan9.html" />
+    <summary>i have been reading about plan 9 and the idea of presenting resources through a common interface. the longer i look at it the more the desktop i have now feels like a collection of historical exceptions.</summary>
+    <content type="text">i have been reading about plan 9 and the idea of presenting resources through a common interface. the longer i look at it the more the desktop i have now feels like a collection of historical exceptions.
+
+i like the idea of each process having a namespace. i am still trying to work out whether that is the same thing as a different directory tree or something more fundamental. i booted 9front in qemu but have not figured out how to copy the notes i wrote in the guest back to the host.
+
+there is an uncomfortable amount of complexity in the tools that we use to accommodate other complex tools. i want to spend more time with systems that started from different assumptions.</content>
+  </entry>
+  <entry>
+    <title>on the accumulation of state</title>
+    <id>urn:uuid:6703575c-ffeb-5db8-b35a-2cd4fb5db634</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/state.html" />
+    <summary>i find the idea of a machine returning to a known state every time it boots very appealing. a machine should not become a different machine through a thousand small decisions i forgot making.</summary>
+    <content type="text">i find the idea of a machine returning to a known state every time it boots very appealing. a machine should not become a different machine through a thousand small decisions i forgot making.
+
+i have been reading the impermanence documentation and started a list of paths that would have to survive a reboot. at the moment the list contains most of my home directory. i still need to work out what happens to files in the directories i do not list.
+
+i have not enabled this on the thinkpad yet. i want to establish the persistence boundary before i start removing things. the declarative model still feels like the right direction.</content>
+  </entry>
+  <entry>
+    <title>a computer is not a consumable</title>
+    <id>urn:uuid:53db3733-62f9-560b-a8e7-83d08c2dd306</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/perma.html" />
+    <summary>the t480 is old enough that there is a certain pressure to replace it, even though the things i actually do have not changed very much. i am interested in the idea of permacomputing as a way to take that pressure less seriously.</summary>
+    <content type="text">the t480 is old enough that there is a certain pressure to replace it, even though the things i actually do have not changed very much. i am interested in the idea of permacomputing as a way to take that pressure less seriously.
+
+i am making an inventory of the parts i could replace without replacing the computer. i have not opened the machine yet because i am waiting for the right screwdriver.
+
+i think performance should be discussed in relation to the resources a program asks for, rather than assuming that more resources will always be available.</content>
+  </entry>
+  <entry>
+    <title>the size of a program</title>
+    <id>urn:uuid:a42f6e79-17e6-5305-a3a7-40b21551c1af</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/suckless.html" />
+    <summary>i have been looking at the suckless philosophy and wondering why a program small enough to read is no longer a normal expectation. the amount of source code involved in displaying a terminal is something i had never really thought about.</summary>
+    <content type="text">i have been looking at the suckless philosophy and wondering why a program small enough to read is no longer a normal expectation. the amount of source code involved in displaying a terminal is something i had never really thought about.
+
+i downloaded the source of st and counted the lines. i was expecting to be able to follow it much more easily than a larger application, but i spent most of the evening looking up xlib functions. i still have not built it.
+
+i do not think a small program is automatically a good program. i do think the burden of justification should belong to complexity.</content>
+  </entry>
+  <entry>
+    <title>reconsidering memory allocation</title>
+    <id>urn:uuid:43e6f07f-7e0e-5bc2-93a2-9c3872fa82ff</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/allocation.html" />
+    <summary>increasingly interested in arena allocation. the idea of associating memory with a lifetime rather than an individual object seems much closer to how i want to think about programs.</summary>
+    <content type="text">increasingly interested in arena allocation. the idea of associating memory with a lifetime rather than an individual object seems much closer to how i want to think about programs.
+
+i tried sketching an arena interface before reading an implementation. i realised that i had not specified where the memory for the arena comes from. i need to understand what malloc does before trying to replace part of it.
+
+i am interested in the way a language makes allocation explicit. i would prefer a program to tell me what it needs from the machine rather than leave that to an invisible layer.</content>
+  </entry>
+  <entry>
+    <title>a small virtual machine</title>
+    <id>urn:uuid:f5368375-9ee9-5b2c-8687-8ed5435e4950</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/uxn.html" />
+    <summary>i have been reading the uxn documentation. i like the idea that a small fixed machine could be enough to make software last longer than a particular operating system.</summary>
+    <content type="text">i have been reading the uxn documentation. i like the idea that a small fixed machine could be enough to make software last longer than a particular operating system.
+
+i drew the two stacks in my notebook and wrote down what i thought an instruction would do. i keep confusing the value on the stack with the address in memory. i am going back through the examples before trying to make anything graphical.
+
+there is something appealing about being able to hold the entire target machine in your head. at the moment i can hold the diagram in my head, which i think is a start.</content>
+  </entry>
+  <entry>
+    <title>a preference for plain text</title>
+    <id>urn:uuid:ff9c0ea1-5c13-5f4d-866d-f59f329e3f65</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/email.html" />
+    <summary>i would rather receive a text document than a small website in my inbox. plain text is legible, searchable, and independent of most of the decisions a mail client makes.</summary>
+    <content type="text">i would rather receive a text document than a small website in my inbox. plain text is legible, searchable, and independent of most of the decisions a mail client makes.
+
+i have written some preferences for correspondence while i work out what to do about my email address. i tried setting up neomutt but have not got sending mail to work yet.
+
+i do not think software should make the simple case into a special case.</content>
+  </entry>
+  <entry>
+    <title>the weight of a document</title>
+    <id>urn:uuid:a637ad17-f78e-53fc-87f7-06c716947f20</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/page-weight.html" />
+    <summary>i want to start treating the size of a document as part of its design. there is no reason for reading a paragraph to require downloading a runtime.</summary>
+    <content type="text">i want to start treating the size of a document as part of its design. there is no reason for reading a paragraph to require downloading a runtime.
+
+i added a page to record the size of the site. i am distinguishing the homepage from the complete collection because it would be misleading to treat every file as something a visitor downloads at once.
+
+i am not sure how to compare the size of my files with the transfer size reported by the browser. for now i am recording the file sizes and keeping the distinction explicit.</content>
+  </entry>
+  <entry>
+    <title>on choosing a language</title>
+    <id>urn:uuid:bc93d301-f00e-5ca9-b79d-83372efd4710</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/language.html" />
+    <summary>i have been reading the manuals for several languages rather than settling on one. i think the assumptions a language makes are more interesting than the list of things it can do.</summary>
+    <content type="text">i have been reading the manuals for several languages rather than settling on one. i think the assumptions a language makes are more interesting than the list of things it can do.
+
+i keep coming back to explicit allocation in zig, and to the idea of building programs from small composable words in forth. i have not yet written a complete program in either.
+
+i started writing down the things i would want in a language of my own. it is mostly a way to make the tradeoffs visible to myself.</content>
+  </entry>
+  <entry>
     <title>dijkstra was right</title>
     <id>urn:uuid:c48a5409-7ce0-5996-8344-cbab523a542e</id>
     <updated>2026-12-09T00:00:00Z</updated>
