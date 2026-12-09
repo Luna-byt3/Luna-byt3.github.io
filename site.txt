@@ -38,3 +38,7 @@ wiki/rust.html                   rust notes
 wiki/security.html               security notes
 wiki/tmux.html                   tmux notes
 wiki/vim.html                    vim motions
+
+feed.html                        subscribe / atom
+journal/nixos.html               moving to nixos: on reproducibility
+wiki/nix.html                    nix notes
