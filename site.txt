@@ -1,44 +1,74 @@
 luna / site index
 
-404.html                         command not found
-changelog.html                   changelog
-colophon.html                    colophon
-contact.html                     contact / keys
-dotfiles.html                    dotfiles
-index.html                       luna's little corner of the internet ~
-journal.html                     journal
-journal/abstraction.html         against unnecessary abstractions
-journal/games.html               on games that resist you
-journal/kernel-0.html            writing my own kernel — part 0
-journal/neovim.html              on leaving vscode for neovim
-journal/personal-web.html        the internet as a place
-journal/physical-media.html      in defense of keeping files
-journal/plain-text.html          the quiet beauty of plain text
-journal/relearning.html          relearning how to use a computer
-journal/small-tools.html         software should be boring
-links.html                       links
-manifesto.html                   some notes on software
-media.html                       media shelf
-now.html                         /now
-projects.html                    ~/src
-projects/fetch.html              littlefetch
-projects/mothsh.html             mothsh
-projects/tinykernel.html         tinykernel
-quotes.html                      commonplace book
-reading.html                     reading log
-rice.html                        desktop / rice
-sitemap.html                     site index
-uses.html                        /uses
-wiki.html                        ~/notes
-wiki/c.html                      c notes
-wiki/git.html                    git mental model
-wiki/linux.html                  linux notes
-wiki/network.html                networking notes
-wiki/rust.html                   rust notes
-wiki/security.html               security notes
-wiki/tmux.html                   tmux notes
-wiki/vim.html                    vim motions
-
-feed.html                        subscribe / atom
-journal/nixos.html               moving to nixos: on reproducibility
-wiki/nix.html                    nix notes
+404.html  command not found
+architecture.html  architecture decisions
+changelog.html  changelog
+colophon.html  colophon
+compatibility.html  compatibility policy
+contact.html  contact / keys
+dotfiles.html  dotfiles
+faq.html  frequently asked questions
+feed.html  subscribe / atom
+hosting.html  owning the infrastructure
+index.html  luna's little corner of the internet ~
+infrastructure.html  ~/www / operations
+journal/abstraction.html  against unnecessary abstractions
+journal/attention.html  against the commodification of attention
+journal/convenience.html  the cost of convenience
+journal/dijkstra.html  dijkstra was right
+journal/editors.html  why your editor matters
+journal/games.html  on games that resist you
+journal/kernel-0.html  writing my own kernel — part 0
+journal/machine.html  on being close to the machine
+journal/manpages.html  reading the manual first
+journal/neovim.html  on leaving vscode for neovim
+journal/nixos.html  moving to nixos: on reproducibility
+journal/personal-web.html  the internet as a place
+journal/physical-media.html  in defense of keeping files
+journal/plain-text.html  the quiet beauty of plain text
+journal/platforms.html  slowly leaving proprietary platforms
+journal/relearning.html  relearning how to use a computer
+journal/small-tools.html  software should be boring
+journal/updates.html  on automatic updates
+journal.html  journal
+layout.html  directory conventions
+licensing.html  on licensing
+links.html  links
+manifesto.html  some notes on software
+media.html  media shelf
+now.html  /now
+operations.html  operations log
+projects/fetch.html  littlefetch
+projects/kuro.html  kuro
+projects/lunalib.html  lunalib
+projects/mothsh.html  mothsh
+projects/murmur.html  murmur
+projects/nocturne.html  nocturne
+projects/still.html  still
+projects/tinykernel.html  tinykernel
+projects.html  ~/src
+protocols.html  a smaller network
+quotes.html  commonplace book
+reading.html  reading log
+rice.html  desktop / rice
+roadmap.html  roadmap
+security.html  security notes / www
+sitemap.html  site index
+uses.html  /uses
+wiki/assembly.html  assembly / first notes
+wiki/boot.html  boot process
+wiki/c.html  c notes
+wiki/compiler.html  compiler notes
+wiki/debugger.html  gdb / things to learn
+wiki/git.html  git mental model
+wiki/linux.html  linux notes
+wiki/memory.html  memory / mental model
+wiki/network.html  networking notes
+wiki/nix.html  nix notes
+wiki/proofs.html  correctness / proof notes
+wiki/rust.html  rust notes
+wiki/security.html  security notes
+wiki/tmux.html  tmux notes
+wiki/vim.html  vim motions
+wiki.html  ~/notes
+workflow.html  an intentional workflow

@@ -9,6 +9,20 @@
   <link href="feed.xml" rel="self" type="application/atom+xml" />
   <link href="journal.html" rel="alternate" type="text/html" />
   <entry>
+    <title>dijkstra was right</title>
+    <id>urn:uuid:c48a5409-7ce0-5996-8344-cbab523a542e</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="journal/dijkstra.html" />
+    <summary>i have been thinking about the distinction between writing a program and understanding a program. i read go to statement considered harmful this morning and i think the more interesting point is that a program should be something you can reason about, not just something that happens to work.</summary>
+    <content type="text">i have been thinking about the distinction between writing a program and understanding a program. i read go to statement considered harmful this morning and i think the more interesting point is that a program should be something you can reason about, not just something that happens to work.
+
+i see people celebrating how quickly they can ship something when there is very little discussion of whether the thing is actually correct. i would rather spend an afternoon getting the structure right than spend an afternoon debugging a bad structure.
+
+i tried applying this to a small c program that copies a string. i still have trouble deciding where the pointer is supposed to go when the function returns. the compiler warning disappeared when i changed a declaration, although i am not sure whether i changed the lifetime or just the type. i have put the example in my notes until i can explain it.
+
+i want to read a discipline of programming next. i have the pdf open but i need to go back over the notation first. i think there is something fundamentally wrong with how programming is taught now.</content>
+  </entry>
+  <entry>
     <title>moving to nixos: on reproducibility</title>
     <id>urn:uuid:138e3cf6-0cca-506e-a907-48d0f0d42593</id>
     <updated>2026-12-09T00:00:00Z</updated>
@@ -25,6 +39,74 @@ the first rebuild took longer than i expected. i spent part of the evening readi
 printing is still not working. suspend is intermittent. the old arch partition is staying until i have a little more confidence in the new setup. i do think reproducibility is a better starting point than convenience, even if i have not really reproduced the system on anything yet.</content>
   </entry>
   <entry>
+    <title>on being close to the machine</title>
+    <id>urn:uuid:b5a25942-541d-5f2d-962f-51efae3092b8</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="journal/machine.html" />
+    <summary>i am increasingly drawn to languages that let you decide what the machine is doing. there is a certain discomfort in knowing that a runtime might be making decisions on your behalf.</summary>
+    <content type="text">i am increasingly drawn to languages that let you decide what the machine is doing. there is a certain discomfort in knowing that a runtime might be making decisions on your behalf.
+
+i opened the disassembly for a hello world program and there was a surprising amount of material before main. i thought the program would start at the first line i wrote. i have been looking for a way to hide the parts that were added by the compiler so i can focus on the actual instructions.
+
+i tried changing the optimization level and the code i was trying to understand stopped appearing in the output. i am going to leave optimization off until i have a better understanding of what is happening.
+
+for now i am trying to be more intentional about when i choose rust instead of python. i would like the things i write to feel closer to the hardware even when they are quite small.</content>
+  </entry>
+  <entry>
+    <title>the cost of convenience</title>
+    <id>urn:uuid:607c7366-3c00-5774-8bb2-c6cc957d99f9</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <link href="journal/convenience.html" />
+    <summary>convenience is usually presented as an unqualified good. i think there is a cost to not having to make decisions about the tools you use.</summary>
+    <content type="text">convenience is usually presented as an unqualified good. i think there is a cost to not having to make decisions about the tools you use.
+
+i spent some time this week moving my notes into a directory structure i can navigate without a search application. i now have separate directories for things i know, things i think i know, and things i want to understand.
+
+i ended up putting the same note about git in two places because it seemed to fit both categories. i need to decide whether the categories describe the subject or my relationship with it.
+
+i still use the desktop search when i need to find a pdf quickly. i am not quite ready to give up that particular convenience.</content>
+  </entry>
+  <entry>
+    <title>why your editor matters</title>
+    <id>urn:uuid:67f05e79-f7a4-52ef-8c6e-b10c4a2f0d00</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link href="journal/editors.html" />
+    <summary>i do not think an editor is a neutral part of the programming process. the things it makes easy eventually become the things you do without thinking.</summary>
+    <content type="text">i do not think an editor is a neutral part of the programming process. the things it makes easy eventually become the things you do without thinking.
+
+i disabled a few plugins because i want to learn the motions rather than depend on a fuzzy finder for everything. i have been using the same small set of mappings for a week.
+
+i am still not sure how registers interact with the system clipboard. i added a mapping to copy selected text so i do not need to think about it every time.
+
+i have spent more time on the configuration than on mothsh this month. i do not think that time was necessarily wasted.</content>
+  </entry>
+  <entry>
+    <title>slowly leaving proprietary platforms</title>
+    <id>urn:uuid:36c7ed08-9d8d-5a5a-928c-b84e1c1d5de5</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link href="journal/platforms.html" />
+    <summary>i would like my online life to depend less on services i cannot run myself. it is difficult to make that change all at once because most of the interesting people i know are still on the same few platforms.</summary>
+    <content type="text">i would like my online life to depend less on services i cannot run myself. it is difficult to make that change all at once because most of the interesting people i know are still on the same few platforms.
+
+i looked into matrix again. i am not running a homeserver yet, mostly because i have not decided how to handle the domain and the machine it would run on.
+
+discord is still the main place i talk to people. i have turned off a few notifications and am trying to use it as a tool rather than somewhere to spend the evening.
+
+i do not think you have to be completely independent before you can start moving in that direction.</content>
+  </entry>
+  <entry>
+    <title>reading the manual first</title>
+    <id>urn:uuid:eb9b8c9a-e20b-5149-9894-1394b8cf5657</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link href="journal/manpages.html" />
+    <summary>i want to get better at finding answers in the documentation instead of going directly to a search engine. there is something appealing about being able to work offline.</summary>
+    <content type="text">i want to get better at finding answers in the documentation instead of going directly to a search engine. there is something appealing about being able to work offline.
+
+i started keeping a small list of man page sections. i used to think the number in parentheses was the version of the command. it makes more sense now that i know there are different sections.
+
+i still find the examples in the arch wiki easier to follow than most manuals. i have started writing my own examples alongside the commands so the next time i need them i can look at my notes.</content>
+  </entry>
+  <entry>
     <title>relearning how to use a computer</title>
     <id>urn:uuid:d468d26b-5ab5-5145-a894-3f26defcb3f4</id>
     <updated>2026-12-02T00:00:00Z</updated>
@@ -35,6 +117,30 @@ printing is still not working. suspend is intermittent. the old arch partition i
 there is a satisfying moment when a command stops being an incantation and starts being a sentence. i am getting there with a few tools. other commands are still in my notes as things to look up.
 
 i would like to spend more time understanding the tools i already have instead of installing new ones.</content>
+  </entry>
+  <entry>
+    <title>on automatic updates</title>
+    <id>urn:uuid:33a190c1-ffc6-53c0-97fe-b0bb6e2d60d2</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link href="journal/updates.html" />
+    <summary>i would rather know what is changing on my computer than discover that a familiar thing has changed overnight. i think a package manager is one of the most important interfaces a system has.</summary>
+    <content type="text">i would rather know what is changing on my computer than discover that a familiar thing has changed overnight. i think a package manager is one of the most important interfaces a system has.
+
+nix generations are one of the things that appeal to me. i am keeping notes about what i changed between rebuilds so i can make the changes more deliberately.
+
+i still have not worked out which parts of my user data a rollback affects. i should probably try that in a virtual machine before relying on it.</content>
+  </entry>
+  <entry>
+    <title>against the commodification of attention</title>
+    <id>urn:uuid:78f4fb32-09ba-5e8b-9ea1-8bf40e23c848</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link href="journal/attention.html" />
+    <summary>i think the web would be more interesting if more people wrote pages without a reason to keep you on them. i like the idea that a page can just end.</summary>
+    <content type="text">i think the web would be more interesting if more people wrote pages without a reason to keep you on them. i like the idea that a page can just end.
+
+i have been trying to read one article at a time instead of accumulating tabs. my current session has a few too many pages about nix and operating systems open.
+
+i am considering a little program to manage a reading queue in plain text. there are probably already good tools for this, but i want to understand what i actually need first.</content>
   </entry>
   <entry>
     <title>in defense of keeping files</title>
