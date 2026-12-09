@@ -1,0 +1,9 @@
+rust notes
+----------
+- ownership and borrowing
+- lifetimes (still wrapping my head around these)
+- Result vs Option
+- traits and generics
+- parsing shell input without allocating everywhere
+
+read more of the rust book before working on mothsh again.
