@@ -1,4 +1,4 @@
-# local development defaults
+# development defaults
 APP_ENV=development
 DEBUG=true
 DB_HOST=localhost

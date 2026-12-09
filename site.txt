@@ -1,0 +1,40 @@
+luna / site index
+
+404.html                         command not found
+changelog.html                   changelog
+colophon.html                    colophon
+contact.html                     contact / keys
+dotfiles.html                    dotfiles
+index.html                       luna's little corner of the internet ~
+journal.html                     journal
+journal/abstraction.html         against unnecessary abstractions
+journal/games.html               on games that resist you
+journal/kernel-0.html            writing my own kernel — part 0
+journal/neovim.html              on leaving vscode for neovim
+journal/personal-web.html        the internet as a place
+journal/physical-media.html      in defense of keeping files
+journal/plain-text.html          the quiet beauty of plain text
+journal/relearning.html          relearning how to use a computer
+journal/small-tools.html         software should be boring
+links.html                       links
+manifesto.html                   some notes on software
+media.html                       media shelf
+now.html                         /now
+projects.html                    ~/src
+projects/fetch.html              littlefetch
+projects/mothsh.html             mothsh
+projects/tinykernel.html         tinykernel
+quotes.html                      commonplace book
+reading.html                     reading log
+rice.html                        desktop / rice
+sitemap.html                     site index
+uses.html                        /uses
+wiki.html                        ~/notes
+wiki/c.html                      c notes
+wiki/git.html                    git mental model
+wiki/linux.html                  linux notes
+wiki/network.html                networking notes
+wiki/rust.html                   rust notes
+wiki/security.html               security notes
+wiki/tmux.html                   tmux notes
+wiki/vim.html                    vim motions
