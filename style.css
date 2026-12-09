@@ -8,34 +8,31 @@ body{max-width:850px;margin-top:24px;font-family:monospace;font-size:13px}h1{fon
 .layout{display:grid;grid-template-columns:175px minmax(0,1fr);gap:23px}.side{border-right:1px solid var(--line);padding-right:14px}.side a{display:block;padding:2px 0}.side h3{font-size:12px;color:var(--dim);margin:18px 0 5px}.avatar{width:64px;height:64px;float:right;margin:0 0 10px 15px;border:1px solid var(--line)}.crumb{font-size:12px;color:var(--dim)}.entry+ .entry{border-top:1px dotted var(--line)}.kv{width:100%;border-collapse:collapse}.kv th,.kv td{text-align:left;vertical-align:top;border-bottom:1px dotted var(--line);padding:6px 8px}.kv th{font-weight:normal;color:var(--cyan);width:35%}.term pre,.snippet{white-space:pre-wrap;overflow-wrap:anywhere}.snippet{border:1px solid var(--line);background:var(--panel);padding:12px;color:var(--green)}.badge img{max-width:100%;height:auto}.badge:has(img){border:0}.side .tiny{font-size:11px;color:var(--dim)}.indexgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.indexgrid a{display:block}.note{border-left:2px solid var(--line);padding-left:12px;color:var(--dim)}.small{font-size:12px}.todo{color:var(--orange)}.badge{font-size:9px}body{max-width:970px} @media(max-width:650px){.layout{display:block}.side{border-right:0;border-bottom:1px solid var(--line);padding:0 0 12px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:4px 12px}.side h3{width:100%;margin:6px 0 0}.side a{display:inline-block}.side .tiny{display:none}.indexgrid{grid-template-columns:1fr}}
 .avatar{width:104px;height:auto;max-height:170px;object-fit:contain;border:0;float:right;margin:0 0 10px 15px}.maturity{font-size:12px;color:var(--green);border-left:2px solid var(--line);padding-left:8px}.maturity a{color:var(--link)}
 
-/* seasonal decoration; the document itself remains independent of it */
-.season-control{display:flex;align-items:center;flex-wrap:wrap;gap:4px 11px;border:0;padding:0;margin:0 0 8px;color:var(--dim);font-size:11px}
-.season-control legend{float:left;margin-right:12px;padding:0;color:var(--dim)}
-.season-control label{cursor:pointer;white-space:nowrap}.season-control input{margin:0;vertical-align:middle;accent-color:var(--link)}
+
+/* document-local presentation preferences */
+.document-settings,.document-appearance{display:none}
+.document-settings:target,.document-appearance:target{display:block}
+body:has(.document-settings:target,.document-appearance:target)>.document-view{display:none}
+.preferences-link{font-size:11px;color:var(--dim);margin-left:.5em}
+.preferences-form fieldset{border:1px solid var(--line);padding:12px;margin:16px 0}
+.preferences-form legend{color:var(--link);padding:0 6px}
+.preferences-form label{display:block;margin:7px 0;cursor:pointer}
+.preferences-form input{accent-color:var(--link);vertical-align:middle;margin-right:8px}
+.weather-layer{display:none;position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:100}
 @media screen and (prefers-reduced-motion:no-preference){
-  body:has(.season-control input[value="snow"]:checked)::before,
-  body:has(.season-control input[value="snow"]:checked)::after,
-  body:has(.season-control input[value="sakura"]:checked)::before,
-  body:has(.season-control input[value="sakura"]:checked)::after{
-    content:"";position:fixed;inset:0;z-index:5;pointer-events:none;
-    background-repeat:repeat;background-size:var(--weather-x) var(--weather-y);
-    opacity:.62;mask-image:linear-gradient(90deg,#000 0%,#0008 28%,#0004 50%,#0008 72%,#000 100%);
-    animation:season-fall var(--weather-duration) linear infinite;
-  }
-  body::before{--weather-x:310px;--weather-y:480px;--weather-duration:24s}
-  body::after{--weather-x:430px;--weather-y:640px;--weather-duration:37s}
-  body:has(.season-control input[value="snow"]:checked)::before{
-    background-image:radial-gradient(circle at 17% 8%,#e5eaf9 0 1px,transparent 2px),radial-gradient(circle at 70% 19%,#d6e2f7 0 1.3px,transparent 2.5px),radial-gradient(circle at 44% 46%,#e5eaf9 0 1px,transparent 2px),radial-gradient(circle at 91% 68%,#dde4f2 0 1.5px,transparent 2.6px),radial-gradient(circle at 10% 84%,#e5eaf9 0 1.2px,transparent 2.2px);
-  }
-  body:has(.season-control input[value="snow"]:checked)::after{
-    background-image:radial-gradient(circle at 34% 13%,#c6d4f4 0 1.8px,transparent 3px),radial-gradient(circle at 82% 39%,#eef0fc 0 2px,transparent 3.5px),radial-gradient(circle at 13% 54%,#d2def8 0 1.5px,transparent 2.8px),radial-gradient(circle at 61% 87%,#e8eaf9 0 1.8px,transparent 3px);
-  }
-  body:has(.season-control input[value="sakura"]:checked)::before{
-    background-image:radial-gradient(ellipse 3px 6px at 17% 8%,#f0a9ca 0 70%,transparent 100%),radial-gradient(ellipse 5px 2.5px at 70% 19%,#e3a3c5 0 70%,transparent 100%),radial-gradient(ellipse 3px 5px at 44% 46%,#f5c5d8 0 70%,transparent 100%),radial-gradient(ellipse 4px 2.5px at 91% 68%,#dba3cd 0 70%,transparent 100%),radial-gradient(ellipse 2.5px 4px at 10% 84%,#edb3cc 0 70%,transparent 100%);
-  }
-  body:has(.season-control input[value="sakura"]:checked)::after{
-    background-image:radial-gradient(ellipse 5px 3px at 34% 13%,#f5c2dc 0 70%,transparent 100%),radial-gradient(ellipse 3.5px 6px at 82% 39%,#e7a1c8 0 70%,transparent 100%),radial-gradient(ellipse 4px 2.5px at 13% 54%,#e4b0cf 0 70%,transparent 100%),radial-gradient(ellipse 3px 5px at 61% 87%,#f6bad1 0 70%,transparent 100%);
-  }
-  @keyframes season-fall{from{background-position:0 0}to{background-position:var(--weather-x) var(--weather-y)}}
+ body:has(input[name="document-weather"][value="snow"]:checked)>.weather-layer,
+ body:has(input[name="document-weather"][value="sakura"]:checked)>.weather-layer,
+ body:has(input[name="document-weather"][value="leaves"]:checked)>.weather-layer{display:block}
+ body:has(.document-settings:target,.document-appearance:target)>.weather-layer{display:none}
+ .weather-layer::before,.weather-layer::after{content:"";position:absolute;inset:0;opacity:.85;pointer-events:none;background-repeat:repeat;background-size:var(--wx) var(--wy);animation:weather-drift var(--duration) linear infinite}
+ .weather-layer::before{--wx:220px;--wy:310px;--duration:17s}
+ .weather-layer::after{--wx:340px;--wy:420px;--duration:26s;opacity:.65;animation-delay:-8s}
+ body:has(input[name="document-weather"][value="snow"]:checked)>.weather-layer::before{background-image:radial-gradient(circle at 12% 9%,#f3f5ff 0 1.5px,transparent 2.5px),radial-gradient(circle at 72% 18%,#dce5ff 0 2px,transparent 3px),radial-gradient(circle at 44% 41%,#fff 0 1.3px,transparent 2.3px),radial-gradient(circle at 91% 62%,#e8efff 0 1.8px,transparent 2.8px),radial-gradient(circle at 19% 82%,#f2f5ff 0 1.5px,transparent 2.5px)}
+ body:has(input[name="document-weather"][value="snow"]:checked)>.weather-layer::after{background-image:radial-gradient(circle at 28% 16%,#d4e2ff 0 2.6px,transparent 3.8px),radial-gradient(circle at 83% 39%,#fff 0 2px,transparent 3px),radial-gradient(circle at 11% 66%,#e5edff 0 2.3px,transparent 3.3px),radial-gradient(circle at 63% 88%,#fff 0 1.8px,transparent 2.8px)}
+ body:has(input[name="document-weather"][value="sakura"]:checked)>.weather-layer::before{background-image:radial-gradient(ellipse 3px 6px at 12% 9%,#f5b0d0 0 75%,transparent 100%),radial-gradient(ellipse 5px 3px at 72% 18%,#ffc8df 0 75%,transparent 100%),radial-gradient(ellipse 3px 5px at 44% 41%,#eaa0c5 0 75%,transparent 100%),radial-gradient(ellipse 4px 3px at 91% 62%,#ffc1d8 0 75%,transparent 100%),radial-gradient(ellipse 3px 5px at 19% 82%,#f1a7cb 0 75%,transparent 100%)}
+ body:has(input[name="document-weather"][value="sakura"]:checked)>.weather-layer::after{background-image:radial-gradient(ellipse 5px 3px at 28% 16%,#f9c3d9 0 75%,transparent 100%),radial-gradient(ellipse 4px 7px at 83% 39%,#f3a7cc 0 75%,transparent 100%),radial-gradient(ellipse 5px 3px at 11% 66%,#f7bdd7 0 75%,transparent 100%),radial-gradient(ellipse 3px 5px at 63% 88%,#efb0d4 0 75%,transparent 100%)}
+ body:has(input[name="document-weather"][value="leaves"]:checked)>.weather-layer::before{--wx:270px;--wy:360px;--duration:20s;background-image:radial-gradient(ellipse 4px 8px at 12% 9%,#c97643 0 72%,transparent 100%),radial-gradient(ellipse 7px 4px at 72% 18%,#d9ad58 0 70%,transparent 100%),radial-gradient(ellipse 4px 7px at 44% 41%,#a94e3b 0 72%,transparent 100%),radial-gradient(ellipse 6px 3px at 91% 62%,#e4a153 0 70%,transparent 100%)}
+ body:has(input[name="document-weather"][value="leaves"]:checked)>.weather-layer::after{--wx:390px;--wy:470px;--duration:29s;background-image:radial-gradient(ellipse 5px 9px at 28% 16%,#da8648 0 72%,transparent 100%),radial-gradient(ellipse 7px 4px at 83% 39%,#d7b063 0 72%,transparent 100%),radial-gradient(ellipse 4px 8px at 11% 66%,#b85b42 0 70%,transparent 100%),radial-gradient(ellipse 6px 4px at 63% 88%,#c88a46 0 70%,transparent 100%)}
+ @keyframes weather-drift{from{background-position:0 0}to{background-position:var(--wx) var(--wy)}}
 }
-@media (prefers-reduced-motion:reduce),print{.season-control{display:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce),print{.weather-layer{display:none!important}html{scroll-behavior:auto}}
