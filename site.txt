@@ -38,6 +38,7 @@ dijkstra was right — journal/dijkstra.html
 why your editor matters — journal/editors.html
 a preference for plain text — journal/email.html
 on games that resist you — journal/games.html
+on names, identity, and the absence of proof — journal/identity-and-proof.html
 writing my own kernel — part 0 — journal/kernel-0.html
 on choosing a language — journal/language.html
 on being close to the machine — journal/machine.html

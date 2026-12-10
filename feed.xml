@@ -2,12 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>luna / journal</title>
   <id>urn:uuid:f4fae497-5e70-57a6-ba1d-c04599479531</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T17:48:37Z</updated>
   <author>
     <name>luna</name>
   </author>
   <link href="feed.xml" rel="self" type="application/atom+xml" />
   <link href="journal.html" rel="alternate" type="text/html" />
+  <entry>
+    <title>on names, identity, and the absence of proof</title>
+    <id>urn:uuid:28bfd292-6f30-416e-ad60-d1333ba2876b</id>
+    <updated>2026-12-10T17:48:37Z</updated>
+    <link href="journal/identity-and-proof.html" />
+    <summary>a small notice before the rest of this entry: someone has been using my discord display name and avatar to ask people to send them direct messages in exchange for free bitcoin. that message was not mine. i am not offering bitcoin, and i will not ask you for money, wallet information, or access to your account. please do not act on messages of that kind.</summary>
+    <content type="text">a small notice before the rest of this entry: someone has been using my discord display name and avatar to ask people to send them direct messages in exchange for free bitcoin. that message was not mine. i am not offering bitcoin, and i will not ask you for money, wallet information, or access to your account. please do not act on messages of that kind.
+
+the message introduced itself as 'the real one'. i find this an interesting choice of words. it is possible to reproduce nearly everything a person sees of an identity on a platform without possessing anything that would establish continuity with that identity. the name is a string. the picture is a file. neither is a particularly meaningful proof of anything.
+
+i think a lot of contemporary interface design quietly encourages us to confuse recognition with verification. a familiar image is reassuring in a way that an unfamiliar sequence of hexadecimal characters is not. the two things have rather different properties, but only one of them is given much space in the interface.
+
+i am reluctant to reduce this to a question of decentralization. a centralized system can provide useful identity guarantees, and a decentralized one can still leave the reader with very little idea of whom they are speaking to. i think the more interesting question is which assumptions an interface permits us to make without noticing that we have made them.
+
+in principle i would prefer to establish continuity through signatures rather than presentation. in practice my old openpgp key is retired, and i have not yet settled on a sensible way of keeping the replacement key and its revocation certificate apart. i had originally intended to resolve this before making the contact page. for now, please treat that key as unavailable and use a channel you already know to be mine to verify anything attributed to me.
+
+i do not think the answer is to make people suspicious of every interaction they have on the internet. i would rather have systems in which trust is something we can reason about explicitly, rather than something we infer from the arrangement of pixels. in the meantime, i would appreciate not having my name attached to offers of free bitcoin.</content>
+  </entry>
   <entry>
     <title>the elegance of plan 9</title>
     <id>urn:uuid:1f1d34cc-e6e2-5ebf-9901-7246ef01e33a</id>
