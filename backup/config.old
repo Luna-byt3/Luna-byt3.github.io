@@ -1,0 +1,9 @@
+# Nonfunctional sample configuration. No credentials are used by this static site.
+# development defaults
+APP_ENV=development
+DEBUG=true
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=changeme
+ADMIN_PASSWORD=admin123
+VERIFY_TLS=false

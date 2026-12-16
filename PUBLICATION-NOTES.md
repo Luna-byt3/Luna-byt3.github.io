@@ -53,3 +53,6 @@ The changes below are grouped by date.
 - 2026-11-27: record an interruption of home-hosting experiment.
 - 2026-12-07: record a discovery of unchanged demo settings.
 - 2026-12-08: finish draft utilities and extend lexer tokens.
+
+## Final snapshot
+The site includes the archive, offline ZIP, validation tools and code examples.

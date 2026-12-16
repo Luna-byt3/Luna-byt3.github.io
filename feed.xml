@@ -1,0 +1,560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://luna-byt3.github.io/">
+  <title>luna / journal</title>
+  <subtitle>current publications from a journal; the journal archive is listed separately on the site.</subtitle>
+  <id>urn:uuid:f4fae497-5e70-57a6-ba1d-c04599479531</id>
+  <updated>2026-12-16T19:48:02Z</updated>
+  <author>
+    <name>luna</name>
+  </author>
+  <link href="feed.xml" rel="self" type="application/atom+xml" />
+  <link href="journal.html" rel="alternate" type="text/html" />
+  <entry>
+    <title>on whether a picture should have an uptime</title>
+    <id>https://luna-byt3.github.io/journal/pictures-with-uptime.html</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <published>2026-12-16T18:02:07Z</published>
+    <link href="journal/pictures-with-uptime.html" />
+    <summary>a 114 mb svg that boots debian, and whether a working demonstration tells you how it was made.</summary>
+    <content type="text">someone posted an svg that boots debian. the full version is 114 mb. opened as a document in the browser, it emulates an x86 machine in webassembly and brings up a debian shell. there is also a 17 mb busybox version without networking. i had been thinking about svg mainly as an alternative to keeping several sizes of the same icon.
+
+some people in the discussion objected to calling it an image. i would still call it an image in the sense that the file is an svg. i am less certain that this is the useful sense. .iso meant i might have to find a spare usb stick. .svg meant i would look at an arrow. knowing what the file contains is a slightly different matter from knowing what opening it will ask the machine to do.
+
+the author says gpt 6.3 astra spent more than two hours producing it. i had initially assumed that someone had worked through the boot and networking pieces individually. i still think fitting a working system into this form is a substantial result. the smaller version interests me more, because without networking there is less to account for in the file. the discussion was mostly about whether it booted. once that was established, i would have liked to see someone explain which parts they would keep if the prompt were no longer available. being able to repeat the result and being able to give an account of it seem to me like different standards. i am more interested in the latter, although it makes for a less convenient demonstration.
+
+this is related to something i was trying to describe in my note on generated software. i can see the value of asking a tool to fill in a part i already understand. if i used it for the parts i do not understand, i would have to work out afterward which questions i should have been asking. on tinykernel i can build an ordinary executable, but i still do not have a bootable image. i have been reading about boot protocols before changing the makefile again. i would prefer to keep those decisions separate until i know which of them belong to the build environment.
+
+there is a smaller version of the same question in how i maintain this site. the weather is css, and the preference belongs to the current document. i have kept the color scheme control in the same panel even though it does not change the palette yet. i want to decide whether the two settings have the same scope before wiring it up.
+
+i started a shell script to inventory the images here while i was looking for a 16-pixel folder icon. i spent about forty minutes deciding whether the output should use bytes or kibibytes. kibibytes are easier to scan, but the sizes of the individual badges are small enough that i want to keep the exact values. i left the folder label as text. the script currently prints bytes.</content>
+  </entry>
+  <entry>
+    <title>on the order of previous things</title>
+    <id>https://luna-byt3.github.io/journal/on-the-order-of-previous-things.html</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <published>2026-12-16T18:53:47Z</published>
+    <link href="journal/on-the-order-of-previous-things.html" />
+    <summary>nixos 26.11 changed some boot entry filenames. i am still considering what a directory should tell you.</summary>
+    <content type="text">the 26.11 release notes say that the systemd-boot entry files are now named by a hash of their contents rather than by generation number. i mentioned in a small nix chat that i thought this meant the list could no longer be reliably ordered by generation. i had read the release note but had not made a new boot entry.
+
+someone who maintains a number of nixos machines pointed me to the sorting section of the boot loader specification. the boot loader has fields inside the entry to sort on; the filename is a fallback. they showed the menu on a machine they had already upgraded and asked which of the entries i thought was in the wrong place. none of them were in the wrong place.
+
+i do not think this is a particularly good test. it establishes that the boot loader can arrange a menu after it has interpreted a set of files. my objection is that an ordered list of generations should be recoverable by listing the directory. i am not convinced it counts as preserving the order if you have to read a specification to find out where it is.
+
+the distinction was described as cosmetic. i did not find that worth replying to. i have noticed that people who administer a great many machines are unusually quick to classify questions about representing their state as questions about appearance. i do not think this is a consequence of having understood state particularly well.
+
+i started a table for the thinkpad with columns for the filename, the version in the entry, and the generation i had meant to keep. the first two columns are filled in for the current system. i have left the old arch partition alone. i am not changing the boot configuration until i can say which of these columns i would use if the menu were unavailable.</content>
+  </entry>
+  <entry>
+    <title>on the scope of an observation</title>
+    <id>https://luna-byt3.github.io/journal/on-the-scope-of-an-observation.html</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <published>2026-12-16T18:43:44Z</published>
+    <link href="journal/on-the-scope-of-an-observation.html" />
+    <summary>a home printer, an unsolicited service announcement, and a note on what to leave out.</summary>
+    <content type="text">i was trying to find out why the printer no longer shows up from the thinkpad. while the print queue was empty, i noticed that the printer was still advertising a service to the local network. this was my own printer, on my own network. i am mentioning that at the beginning because it is the first thing i would want to know about someone else's account of the same observation.
+
+i made a note of what the device was willing to say about itself before i had asked it to do anything. the model and address are not reproduced here. neither is especially sensitive in isolation. i would rather decide what the note is for before deciding how much of the original environment belongs in it.
+
+someone in a small chat asked whether i meant service discovery. i said that was the mechanism. they recognized the announcement and suggested looking at the queue on the laptop. i did not include the screenshot i had prepared. once the conversation is about getting the printer to work, it is hard to return to the question of what the printer thought it had made public.
+
+i have been sorting out what i mean by reconnaissance in my notes. a tool can list things it receives, and a person can decide to call everything on that list a finding. there is usually very little said about the decision in between. it is one reason i would rather someone send the sentence they wrote in their notebook than the name of the tool they used.
+
+there is not presently anything to report to the manufacturer. the device appears to be doing what it was designed to do. i have kept the observation separate from my site notes, since it concerns a different boundary. i still need to find out why the print queue is empty.</content>
+  </entry>
+  <entry>
+    <title>on names, identity, and the absence of proof</title>
+    <id>urn:uuid:28bfd292-6f30-416e-ad60-d1333ba2876b</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/identity-and-proof.html" />
+    <summary>notes on verification, identity and signatures.</summary>
+    <content type="text">this is not an active security bulletin. about the archive
+
+a small notice before the rest of this entry: someone has been using my discord display name and avatar to ask people to send them direct messages in exchange for free bitcoin. that message was not mine. i am not offering bitcoin, and i will not ask you for money, wallet information, or access to your account. please do not act on messages of that kind.
+
+the message introduced itself as 'the real one'. i find this an interesting choice of words. it is possible to reproduce nearly everything a person sees of an identity on a platform without possessing anything that would establish continuity with that identity. the name is a string. the picture is a file. neither is a particularly meaningful proof of anything.
+
+i think a lot of contemporary interface design quietly encourages us to confuse recognition with verification. a familiar image is reassuring in a way that an unfamiliar sequence of hexadecimal characters is not. the two things have rather different properties, but only one of them is given much space in the interface.
+
+i am reluctant to reduce this to a question of decentralization. a centralized system can provide useful identity guarantees, and a decentralized one can still leave the reader with very little idea of whom they are speaking to. i think the more interesting question is which assumptions an interface permits us to make without noticing that we have made them.
+
+in principle i would prefer to establish continuity through signatures rather than presentation. in practice my old openpgp key is retired, and i have not yet settled on a sensible way of keeping the replacement key and its revocation certificate apart. i had originally intended to resolve this before making the contact page. for now, please treat that key as unavailable and use a channel you already know to be mine to verify anything attributed to me.
+
+i do not think the answer is to make people suspicious of every interaction they have on the internet. i would rather have systems in which trust is something we can reason about explicitly, rather than something we infer from the arrangement of pixels. in the meantime, i would appreciate not having my name attached to offers of free bitcoin.</content>
+  </entry>
+  <entry>
+    <title>the elegance of plan 9</title>
+    <id>urn:uuid:1f1d34cc-e6e2-5ebf-9901-7246ef01e33a</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/plan9.html" />
+    <summary>i have been reading about plan 9 and the idea of presenting resources through a common interface. the longer i look at it the more the desktop i have now feels like a collection of historical exceptions.</summary>
+    <content type="text">seedling · tended 2026-12-09 · garden
+
+i have been reading about plan 9 and the idea of presenting resources through a common interface. the longer i look at it the more the desktop i have now feels like a collection of historical exceptions.
+
+i like the idea of each process having a namespace. i am still trying to work out whether that is the same thing as a different directory tree or something more fundamental. i booted 9front in qemu but have not figured out how to copy the notes i wrote in the guest back to the host.
+
+most explanations i find now begin with which applications it does not run. that is useful if the point is to replace a laptop. i would rather start with why somebody would arrange a system like this in the first place. the notes are still in the guest.
+
+there is an uncomfortable amount of complexity in the tools that we use to accommodate other complex tools. i want to spend more time with systems that started from different assumptions.
+
+related notes:
+
+digital garden
+experiments
+
+other ways to compute
+networking notes</content>
+  </entry>
+  <entry>
+    <title>on the accumulation of state</title>
+    <id>urn:uuid:6703575c-ffeb-5db8-b35a-2cd4fb5db634</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/state.html" />
+    <summary>i find the idea of a machine returning to a known state every time it boots very appealing. a machine should not become a different machine through a thousand small decisions i forgot making.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i find the idea of a machine returning to a known state every time it boots very appealing. a machine should not become a different machine through a thousand small decisions i forgot making.
+
+i have been reading the impermanence documentation and started a list of paths that would have to survive a reboot. at the moment the list contains most of my home directory. i still need to work out what happens to files in the directories i do not list.
+
+i have not enabled this on the thinkpad yet. i want to establish the persistence boundary before i start removing things. the declarative model still feels like the right direction.
+
+related notes:
+
+digital garden
+experiments
+
+towards a known state
+nix notes</content>
+  </entry>
+  <entry>
+    <title>a computer is not a consumable</title>
+    <id>urn:uuid:53db3733-62f9-560b-a8e7-83d08c2dd306</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/perma.html" />
+    <summary>the t480 is old enough that there is a certain pressure to replace it, even though the things i actually do have not changed very much. i am interested in the idea of permacomputing as a way to take that pressure less seriously.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+the t480 is old enough that there is a certain pressure to replace it, even though the things i actually do have not changed very much. i am interested in the idea of permacomputing as a way to take that pressure less seriously.
+
+i am making an inventory of the parts i could replace without replacing the computer. i have not opened the machine yet because i am waiting for the right screwdriver.
+
+i think performance should be discussed in relation to the resources a program asks for, rather than assuming that more resources will always be available.
+
+related notes:
+
+digital garden
+experiments
+
+hardware / longevity
+the size of a program</content>
+  </entry>
+  <entry>
+    <title>the size of a program</title>
+    <id>urn:uuid:a42f6e79-17e6-5305-a3a7-40b21551c1af</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/suckless.html" />
+    <summary>i have been looking at the suckless philosophy and wondering why a program small enough to read is no longer a normal expectation. the amount of source code involved in displaying a terminal is something i had never really thought about.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i have been looking at the suckless philosophy and wondering why a program small enough to read is no longer a normal expectation. the amount of source code involved in displaying a terminal is something i had never really thought about.
+
+i downloaded the source of st and counted the lines. i was expecting to be able to follow it much more easily than a larger application, but i spent most of the evening looking up xlib functions. i still have not built it.
+
+someone asked which patches i was using. i said i was still establishing what i wanted the unpatched terminal to do. the person had already built it and was asking about an actual difference in behavior. i have become a little reluctant to exchange patch lists before establishing whether we mean the same thing by a baseline.
+
+i do not think a small program is automatically a good program. i do think the burden of justification should belong to complexity.
+
+related notes:
+
+digital garden
+experiments
+
+a computer is not a consumable
+software should be boring</content>
+  </entry>
+  <entry>
+    <title>reconsidering memory allocation</title>
+    <id>urn:uuid:43e6f07f-7e0e-5bc2-93a2-9c3872fa82ff</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/allocation.html" />
+    <summary>increasingly interested in arena allocation. the idea of associating memory with a lifetime rather than an individual object seems much closer to how i want to think about programs.</summary>
+    <content type="text">seedling · tended 2026-12-09 · garden
+
+increasingly interested in arena allocation. the idea of associating memory with a lifetime rather than an individual object seems much closer to how i want to think about programs.
+
+i tried sketching an arena interface before reading an implementation. i realised that i had not specified where the memory for the arena comes from. i need to understand what malloc does before trying to replace part of it.
+
+i am interested in the way a language makes allocation explicit. i would prefer a program to tell me what it needs from the machine rather than leave that to an invisible layer.
+
+related notes:
+
+digital garden
+experiments
+
+vesper / design notes
+memory / mental model
+rust notes</content>
+  </entry>
+  <entry>
+    <title>a small virtual machine</title>
+    <id>urn:uuid:f5368375-9ee9-5b2c-8687-8ed5435e4950</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/uxn.html" />
+    <summary>i have been reading the uxn documentation. i like the idea that a small fixed machine could be enough to make software last longer than a particular operating system.</summary>
+    <content type="text">seedling · tended 2026-12-09 · garden
+
+i have been reading the uxn documentation. i like the idea that a small fixed machine could be enough to make software last longer than a particular operating system.
+
+i drew the two stacks in my notebook and wrote down what i thought an instruction would do. i keep confusing the value on the stack with the address in memory. i am going back through the examples before trying to make anything graphical.
+
+there is something appealing about being able to hold the entire target machine in your head. at the moment i can hold the diagram in my head, which i think is a start.
+
+related notes:
+
+digital garden
+experiments
+
+other ways to compute
+assembly / first notes</content>
+  </entry>
+  <entry>
+    <title>a preference for plain text</title>
+    <id>urn:uuid:ff9c0ea1-5c13-5f4d-866d-f59f329e3f65</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/email.html" />
+    <summary>i would rather receive a text document than a small website in my inbox. plain text is legible, searchable, and independent of most of the decisions a mail client makes.</summary>
+    <content type="text">i would rather receive a text document than a small website in my inbox. plain text is legible, searchable, and independent of most of the decisions a mail client makes.
+
+i have written some preferences for correspondence while i work out what to do about my email address. i tried setting up neomutt but have not got sending mail to work yet.
+
+i do not think software should make the simple case into a special case.
+
+related notes:
+
+digital garden
+experiments</content>
+  </entry>
+  <entry>
+    <title>the weight of a document</title>
+    <id>urn:uuid:a637ad17-f78e-53fc-87f7-06c716947f20</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/page-weight.html" />
+    <summary>i want to start treating the size of a document as part of its design. there is no reason for reading a paragraph to require downloading a runtime.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i want to start treating the size of a document as part of its design. there is no reason for reading a paragraph to require downloading a runtime.
+
+i added a page to record the size of the site. i am distinguishing the homepage from the complete collection because it would be misleading to treat every file as something a visitor downloads at once.
+
+i am not sure how to compare the size of my files with the transfer size reported by the browser. for now i am recording the file sizes and keeping the distinction explicit.
+
+related notes:
+
+digital garden
+experiments
+
+the internet as a place</content>
+  </entry>
+  <entry>
+    <title>on choosing a language</title>
+    <id>urn:uuid:bc93d301-f00e-5ca9-b79d-83372efd4710</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/language.html" />
+    <summary>i have been reading the manuals for several languages rather than settling on one. i think the assumptions a language makes are more interesting than the list of things it can do.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i have been reading the manuals for several languages rather than settling on one. i think the assumptions a language makes are more interesting than the list of things it can do.
+
+i keep coming back to explicit allocation in zig, and to the idea of building programs from small composable words in forth. i have not yet written a complete program in either.
+
+i do not get very much out of hearing which language someone uses at work. it usually explains why they have examples ready, which is useful, but not why they think a particular operation should be implicit. i am trying to ask that question before i get attached to an answer supplied by habit.
+
+i started writing down the things i would want in a language of my own. it is mostly a way to make the tradeoffs visible to myself.
+
+related notes:
+
+digital garden
+experiments
+
+languages / notes on taste
+vesper / a small language
+compiler notes</content>
+  </entry>
+  <entry>
+    <title>dijkstra was right</title>
+    <id>urn:uuid:c48a5409-7ce0-5996-8344-cbab523a542e</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/dijkstra.html" />
+    <summary>i have been thinking about the distinction between writing a program and understanding a program. i read go to statement considered harmful this morning and i think the more interesting point is that a program should be something you can reason about, not just something that happens to work.</summary>
+    <content type="text">evergreen · tended 2026-12-09 · garden
+
+i have been thinking about the distinction between writing a program and understanding a program. i read go to statement considered harmful this morning and i think the more interesting point is that a program should be something you can reason about, not just something that happens to work.
+
+an engineer can reasonably be proud of a program that has survived years in production. i am less sure that this answers the question i am asking. it is difficult to tell which properties anyone intended when the main argument for the design is how long it has been there. i would rather see one assertion that the author is prepared to defend without referring to the test suite.
+
+i tried applying this to a small c program that copies a string. i still have trouble deciding where the pointer is supposed to go when the function returns. the compiler warning disappeared when i changed a declaration, although i am not sure whether i changed the lifetime or just the type. i have put the example in my notes until i can explain it.
+
+i want to read a discipline of programming next. i have the pdf open but i need to go back over the notation first. i think there is something fundamentally wrong with how programming is taught now.
+
+some notes on software
+reading room / papers and essays
+correctness / proof notes</content>
+  </entry>
+  <entry>
+    <title>moving to nixos: on reproducibility</title>
+    <id>urn:uuid:138e3cf6-0cca-506e-a907-48d0f0d42593</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/nixos.html" rel="alternate" type="text/html" />
+    <summary>i have been moving the thinkpad from arch to nixos. i still like arch, and a lot of what i know about linux came from its wiki. but i have been thinking about the difference between a machine that works and knowing why it works.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i have been moving the thinkpad from arch to nixos. i still like arch, and a lot of what i know about linux came from its wiki. but i have been thinking about the difference between a machine that works and knowing why it works.
+
+on arch my configuration was partly a record of decisions and partly the accumulated result of decisions i no longer remember. the idea of describing the desired system in a file feels more intentional. i want to be able to read a configuration and understand the machine that follows from it.
+
+i am using flakes for the system and eventually want home-manager to handle the user environment. at the moment i still have a directory called old-config in my home directory and a few packages installed outside the system configuration because i needed them quickly.
+
+the first rebuild took longer than i expected. i spent part of the evening reading about evaluation and then realized that the option i was looking for was in a different module. i think there is a difference between friction that teaches you something and friction that just consumes your time. i am not always sure which one i am experiencing.
+
+printing is still not working. suspend is intermittent. the old arch partition is staying until i have a little more confidence in the new setup. i do think reproducibility is a better starting point than convenience, even if i have not really reproduced the system on anything yet.
+
+configuration excerpts · ← journal index
+
+nix notes</content>
+  </entry>
+  <entry>
+    <title>on being close to the machine</title>
+    <id>urn:uuid:b5a25942-541d-5f2d-962f-51efae3092b8</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/machine.html" />
+    <summary>i am increasingly drawn to languages that let you decide what the machine is doing. there is a certain discomfort in knowing that a runtime might be making decisions on your behalf.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i am increasingly drawn to languages that let you decide what the machine is doing. there is a certain discomfort in knowing that a runtime might be making decisions on your behalf.
+
+i opened the disassembly for a hello world program and there was a surprising amount of material before main. i thought the program would start at the first line i wrote. i have been looking for a way to hide the parts that were added by the compiler so i can focus on the actual instructions.
+
+i tried changing the optimization level and the code i was trying to understand stopped appearing in the output. i am going to leave optimization off until i have a better understanding of what is happening.
+
+for now i am trying to be more intentional about when i choose rust instead of python. i would like the things i write to feel closer to the hardware even when they are quite small.
+
+assembly / first notes</content>
+  </entry>
+  <entry>
+    <title>the cost of convenience</title>
+    <id>urn:uuid:607c7366-3c00-5774-8bb2-c6cc957d99f9</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/convenience.html" />
+    <summary>convenience is usually presented as an unqualified good. i think there is a cost to not having to make decisions about the tools you use.</summary>
+    <content type="text">evergreen · tended 2026-12-09 · garden
+
+convenience is usually presented as an unqualified good. i think there is a cost to not having to make decisions about the tools you use.
+
+i spent some time this week moving my notes into a directory structure i can navigate without a search application. i now have separate directories for things i know, things i think i know, and things i want to understand.
+
+i ended up putting the same note about git in two places because it seemed to fit both categories. i need to decide whether the categories describe the subject or my relationship with it.
+
+i still use the desktop search when i need to find a pdf quickly. i am not quite ready to give up that particular convenience.
+
+small hills
+things i would rather avoid</content>
+  </entry>
+  <entry>
+    <title>why your editor matters</title>
+    <id>urn:uuid:67f05e79-f7a4-52ef-8c6e-b10c4a2f0d00</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/editors.html" />
+    <summary>i do not think an editor is a neutral part of the programming process. the things it makes easy eventually become the things you do without thinking.</summary>
+    <content type="text">i do not think an editor is a neutral part of the programming process. the things it makes easy eventually become the things you do without thinking.
+
+i disabled a few plugins because i want to learn the motions rather than depend on a fuzzy finder for everything. i have been using the same small set of mappings for a week.
+
+i am still not sure how registers interact with the system clipboard. i added a mapping to copy selected text so i do not need to think about it every time.
+
+i have spent more time on the configuration than on mothsh this month. i do not think that time was necessarily wasted.</content>
+  </entry>
+  <entry>
+    <title>slowly leaving proprietary platforms</title>
+    <id>urn:uuid:36c7ed08-9d8d-5a5a-928c-b84e1c1d5de5</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/platforms.html" />
+    <summary>i would like my online life to depend less on services i cannot run myself. it is difficult to make that change all at once because most of the interesting people i know are still on the same few platforms.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i would like my online life to depend less on services i cannot run myself. it is difficult to make that change all at once because most of the interesting people i know are still on the same few platforms.
+
+i looked into matrix again. i am not running a homeserver yet, mostly because i have not decided how to handle the domain and the machine it would run on.
+
+discord is still the main place i talk to people. i have turned off a few notifications and am trying to use it as a tool rather than somewhere to spend the evening.
+
+i do not think you have to be completely independent before you can start moving in that direction.
+
+correspondence preferences
+things i would rather avoid</content>
+  </entry>
+  <entry>
+    <title>reading the manual first</title>
+    <id>urn:uuid:eb9b8c9a-e20b-5149-9894-1394b8cf5657</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/manpages.html" />
+    <summary>i want to get better at finding answers in the documentation instead of going directly to a search engine. there is something appealing about being able to work offline.</summary>
+    <content type="text">i want to get better at finding answers in the documentation instead of going directly to a search engine. there is something appealing about being able to work offline.
+
+i started keeping a small list of man page sections. i used to think the number in parentheses was the version of the command. it makes more sense now that i know there are different sections.
+
+i still find the examples in the arch wiki easier to follow than most manuals. i have started writing my own examples alongside the commands so the next time i need them i can look at my notes.</content>
+  </entry>
+  <entry>
+    <title>relearning how to use a computer</title>
+    <id>urn:uuid:d468d26b-5ab5-5145-a894-3f26defcb3f4</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/relearning.html" rel="alternate" type="text/html" />
+    <summary>i used computers for years without knowing what a lot of the things on the screen meant. learning linux has been partly about undoing that habit of looking for the correct button.</summary>
+    <content type="text">i used computers for years without knowing what a lot of the things on the screen meant. learning linux has been partly about undoing that habit of looking for the correct button.
+
+there is a satisfying moment when a command stops being an incantation and starts being a sentence. i am getting there with a few tools. other commands are still in my notes as things to look up.
+
+i would like to spend more time understanding the tools i already have instead of installing new ones.</content>
+  </entry>
+  <entry>
+    <title>on automatic updates</title>
+    <id>urn:uuid:33a190c1-ffc6-53c0-97fe-b0bb6e2d60d2</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/updates.html" />
+    <summary>i would rather know what is changing on my computer than discover that a familiar thing has changed overnight. i think a package manager is one of the most important interfaces a system has.</summary>
+    <content type="text">i would rather know what is changing on my computer than discover that a familiar thing has changed overnight. i think a package manager is one of the most important interfaces a system has.
+
+nix generations are one of the things that appeal to me. i am keeping notes about what i changed between rebuilds so i can make the changes more deliberately.
+
+i still have not worked out which parts of my user data a rollback affects. i should probably try that in a virtual machine before relying on it.</content>
+  </entry>
+  <entry>
+    <title>against the commodification of attention</title>
+    <id>urn:uuid:78f4fb32-09ba-5e8b-9ea1-8bf40e23c848</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/attention.html" />
+    <summary>i think the web would be more interesting if more people wrote pages without a reason to keep you on them. i like the idea that a page can just end.</summary>
+    <content type="text">evergreen · tended 2026-12-09 · garden
+
+i think the web would be more interesting if more people wrote pages without a reason to keep you on them. i like the idea that a page can just end.
+
+i have been trying to read one article at a time instead of accumulating tabs. my current session has a few too many pages about nix and operating systems open.
+
+i am considering a little program to manage a reading queue in plain text. there are probably already good tools for this, but i want to understand what i actually need first.
+
+a note on generated software
+small hills</content>
+  </entry>
+  <entry>
+    <title>in defense of keeping files</title>
+    <id>urn:uuid:91d4640c-1d41-504a-b513-8992b46c6c7f</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/physical-media.html" rel="alternate" type="text/html" />
+    <summary>i have been organizing the music on my external drive again. there is something reassuring about knowing a file will still be there if i stop paying for a service.</summary>
+    <content type="text">i have been organizing the music on my external drive again. there is something reassuring about knowing a file will still be there if i stop paying for a service.
+
+i do not have a perfect system. i have duplicates, missing cover art and directories named things like sorted-new. still, at least the problems are mine to solve.
+
+next task is to make a second backup. i have been putting that off for longer than i would like to admit.</content>
+  </entry>
+  <entry>
+    <title>against unnecessary abstractions</title>
+    <id>urn:uuid:00e6cd71-3262-54a7-89bc-45a6357abb5b</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/abstraction.html" rel="alternate" type="text/html" />
+    <summary>i started writing a helper to avoid repeating a few lines in a small script. by the time i had finished the helper i had more code than i started with, and a configuration file.</summary>
+    <content type="text">budding · tended 2026-12-09 · garden
+
+i started writing a helper to avoid repeating a few lines in a small script. by the time i had finished the helper i had more code than i started with, and a configuration file.
+
+i think this is a useful reminder that a pattern is not automatically an abstraction. sometimes a few lines of repetition are clearer than a new interface.
+
+i still like abstractions. i just want to get better at recognizing when i need one.
+
+correctness / proof notes</content>
+  </entry>
+  <entry>
+    <title>on games that resist you</title>
+    <id>urn:uuid:a415eb71-9803-5cfc-9f33-bd4ba21699b2</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/games.html" rel="alternate" type="text/html" />
+    <summary>i keep coming back to games that feel a little indifferent to me. e.y.e. has an odd combination of systems and writing that makes it difficult to separate what is intended from what is not. i find that interesting.</summary>
+    <content type="text">i keep coming back to games that feel a little indifferent to me. e.y.e. has an odd combination of systems and writing that makes it difficult to separate what is intended from what is not. i find that interesting.
+
+there is a difference between inconvenience and an interesting constraint. i do not always know which one i am looking at. quake iii has a very direct sort of movement, whereas yume nikki is almost entirely about wandering.
+
+i wish more games were comfortable with silence. not every moment needs to be explained.</content>
+  </entry>
+  <entry>
+    <title>software should be boring</title>
+    <id>urn:uuid:1adbe41f-734e-5ef9-973b-02631a2f54c1</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/small-tools.html" rel="alternate" type="text/html" />
+    <summary>i like tools that do one thing well enough that i stop thinking about them. it is a different sort of beauty from a clever interface or a large feature list.</summary>
+    <content type="text">evergreen · tended 2026-12-09 · garden
+
+i like tools that do one thing well enough that i stop thinking about them. it is a different sort of beauty from a clever interface or a large feature list.
+
+i am trying to make my own projects smaller. mothsh initially had a list of features that would have made sense for a real shell. i have removed most of them because i want to understand the first few.
+
+the difficult part is accepting that a boring program can be complete.
+
+other ways to compute
+the size of a program</content>
+  </entry>
+  <entry>
+    <title>the quiet beauty of plain text</title>
+    <id>urn:uuid:88f1888d-f792-5602-a4b5-28226ce5a79a</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/plain-text.html" rel="alternate" type="text/html" />
+    <summary>a text file does not ask very much of the person who opens it. there is a lot to be said for that. it can be copied, searched, diffed and read in almost any environment.</summary>
+    <content type="text">a text file does not ask very much of the person who opens it. there is a lot to be said for that. it can be copied, searched, diffed and read in almost any environment.
+
+i have started moving small notes out of applications and into a directory. the hard part is not choosing the format, it is deciding where things go. i am currently using filenames and a few index files.
+
+i was tempted to write a program for managing it all, but that would probably defeat the point.</content>
+  </entry>
+  <entry>
+    <title>on leaving vscode for neovim</title>
+    <id>urn:uuid:f567f6ea-ba6a-5750-8d13-3844f3a4dfa8</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/neovim.html" rel="alternate" type="text/html" />
+    <summary>i wanted to be more intentional about how i edit text. modal editing was frustrating for the first few days, especially when i just wanted to select something with the mouse.</summary>
+    <content type="text">i wanted to be more intentional about how i edit text. modal editing was frustrating for the first few days, especially when i just wanted to select something with the mouse.
+
+once i started thinking about changes as operations on text objects, some things became easier. i like being able to keep the editor inside the same terminal session as the build.
+
+i still have an embarrassingly long list of plugins installed. next step is to go through them one by one and figure out what i actually use.</content>
+  </entry>
+  <entry>
+    <title>the internet as a place</title>
+    <id>urn:uuid:90e2a4b1-8268-588f-9d0b-a977c64b0f61</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/personal-web.html" rel="alternate" type="text/html" />
+    <summary>i used to find pages through links on other pages. they were not always useful, but you could tell someone had made them. lately i feel like i move between the same handful of surfaces.</summary>
+    <content type="text">evergreen · tended 2026-12-09 · garden
+
+i used to find pages through links on other pages. they were not always useful, but you could tell someone had made them. lately i feel like i move between the same handful of surfaces.
+
+i do not think a personal site needs a reason to exist. it can just be a few files that another person can look at. not every page needs a login or an engagement metric.
+
+this is partly why i am making this site. i have no particular audience in mind. i would like to have somewhere to put things without deciding whether they are worth posting.
+
+the weight of a document
+offline edition</content>
+  </entry>
+  <entry>
+    <title>writing my own kernel — part 0</title>
+    <id>urn:uuid:da45463a-73d1-5023-b4d6-1cd9d16af48a</id>
+    <updated>2026-12-16T19:48:02Z</updated>
+    <link href="journal/kernel-0.html" rel="alternate" type="text/html" />
+    <summary>i have been thinking a lot about the layers between a program and the machine it runs on. when i open a terminal, something has already made a surprising number of decisions for me.</summary>
+    <content type="text">i have been thinking a lot about the layers between a program and the machine it runs on. when i open a terminal, something has already made a surprising number of decisions for me.
+
+the point of this project is not to compete with an existing operating system. i want to follow a small piece of code all the way down and understand what is actually there. for now the target is an emulator and a single line of output.
+
+i spent most of this week comparing boot protocols. i probably need to stop reading about alternatives and pick one. part 1 will be about getting an environment set up.</content>
+  </entry>
+</feed>

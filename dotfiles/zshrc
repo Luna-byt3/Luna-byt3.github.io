@@ -1,0 +1,12 @@
+# shell config
+export EDITOR=nvim
+export VISUAL=nvim
+HISTSIZE=10000
+SAVEHIST=10000
+HISTFILE=~/.zsh_history
+alias v=nvim
+alias ll='ls -lah --color=auto'
+alias gs='git status'
+autoload -Uz compinit
+compinit
+PROMPT='%F{green}%n@%m%f %F{cyan}%~%f $ '

@@ -1,0 +1,127 @@
+luna / site index
+
+command not found — 404.html
+a note on generated software — ai.html
+animation / viewing notes — anime-notes.html
+animation / positions — anime-positions.html
+animation / selected works — anime-shelf.html
+animation / unfinished shelf — anime-watch.html
+animation / a few notes — anime.html
+architecture decisions — architecture.html
+blank — blank.html
+changelog — changelog.html
+colophon — colophon.html
+compatibility policy — compatibility.html
+other ways to compute — computing.html
+contact / keys — contact.html
+default applications — defaults.html
+dotfiles — dotfiles.html
+corrections to my notes — errata.html
+experiments / lab notes — experiments.html
+frequently asked questions — faq.html
+subscribe / atom — feed.html
+~/garden — garden.html
+words i am working with — glossary.html
+hardware / longevity — hardware.html
+small hills — hills.html
+owning the infrastructure — hosting.html
+ideas / not a roadmap — ideas.html
+towards a known state — impermanence.html
+luna's little corner of the internet ~ — index.html
+~/www / operations — infrastructure.html
+journal — journal.html
+against unnecessary abstractions — journal/abstraction.html
+reconsidering memory allocation — journal/allocation.html
+against the commodification of attention — journal/attention.html
+the cost of convenience — journal/convenience.html
+dijkstra was right — journal/dijkstra.html
+why your editor matters — journal/editors.html
+a preference for plain text — journal/email.html
+on games that resist you — journal/games.html
+on names, identity, and the absence of proof — journal/identity-and-proof.html
+writing my own kernel — part 0 — journal/kernel-0.html
+on choosing a language — journal/language.html
+on being close to the machine — journal/machine.html
+reading the manual first — journal/manpages.html
+on leaving vscode for neovim — journal/neovim.html
+moving to nixos: on reproducibility — journal/nixos.html
+on the order of previous things — journal/on-the-order-of-previous-things.html
+on the scope of an observation — journal/on-the-scope-of-an-observation.html
+the weight of a document — journal/page-weight.html
+a computer is not a consumable — journal/perma.html
+the internet as a place — journal/personal-web.html
+in defense of keeping files — journal/physical-media.html
+on whether a picture should have an uptime — journal/pictures-with-uptime.html
+the quiet beauty of plain text — journal/plain-text.html
+the elegance of plan 9 — journal/plan9.html
+slowly leaving proprietary platforms — journal/platforms.html
+relearning how to use a computer — journal/relearning.html
+software should be boring — journal/small-tools.html
+on the accumulation of state — journal/state.html
+the size of a program — journal/suckless.html
+on automatic updates — journal/updates.html
+a small virtual machine — journal/uxn.html
+languages / notes on taste — languages.html
+directory conventions — layout.html
+on licensing — licensing.html
+links — links.html
+correspondence preferences — mail.html
+some notes on software — manifesto.html
+media shelf — media.html
+things i would rather avoid — nope.html
+/now — now.html
+offline edition — offline.html
+operations log — operations.html
+reading room / papers and essays — papers.html
+weight of a document — performance.html
+~/src — projects.html
+littlefetch — projects/fetch.html
+kuro — projects/kuro.html
+lunalib — projects/lunalib.html
+mothsh — projects/mothsh.html
+murmur — projects/murmur.html
+nocturne — projects/nocturne.html
+still — projects/still.html
+tinykernel — projects/tinykernel.html
+vesper / grammar draft — projects/vesper-grammar.html
+vesper / design notes — projects/vesper-spec.html
+vesper / a small language — projects/vesper.html
+a smaller network — protocols.html
+questions i keep returning to — questions.html
+commonplace book — quotes.html
+reading log — reading.html
+desktop / rice — rice.html
+roadmap — roadmap.html
+security notes / www — security.html
+site index — sitemap.html
+/ pages — slash.html
+today i learned — til.html
+/uses — uses.html
+~/notes — wiki.html
+assembly / first notes — wiki/assembly.html
+boot process — wiki/boot.html
+c notes — wiki/c.html
+compiler notes — wiki/compiler.html
+gdb / things to learn — wiki/debugger.html
+git mental model — wiki/git.html
+linux notes — wiki/linux.html
+memory / mental model — wiki/memory.html
+networking notes — wiki/network.html
+nix notes — wiki/nix.html
+correctness / proof notes — wiki/proofs.html
+rust notes — wiki/rust.html
+security notes — wiki/security.html
+tmux notes — wiki/tmux.html
+vim motions — wiki/vim.html
+an intentional workflow — workflow.html
+
+JOURNAL ARCHIVE
+archive home — archive.html
+2023 — archive-2023.html
+2024 — archive-2024.html
+2025 — archive-2025.html
+2026 — archive-2026.html
+
+STUDY EXERCISES
+list_dir.sh — downloads/list_dir.sh
+tinykernel.c — downloads/tinykernel.c

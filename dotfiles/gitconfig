@@ -1,0 +1,7 @@
+[core]
+    editor = nvim
+[init]
+    defaultBranch = main
+[alias]
+    st = status --short
+    lg = log --oneline --graph --decorate

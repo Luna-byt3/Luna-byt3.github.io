@@ -1,0 +1,9 @@
+linux notes
+-----------
+ss -tulpn      list listening sockets
+lsblk -f       block devices and filesystems
+journalctl -b  current boot log
+file ./a.out   executable format
+readelf -h ./a.out
+
+look into namespaces and cgroups next.
