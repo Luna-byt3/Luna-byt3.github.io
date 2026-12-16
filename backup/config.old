@@ -1,4 +1,4 @@
-# Nonfunctional sample configuration. No credentials are used by this static site.
+# Example configuration format. No credentials are included.
 # development defaults
 APP_ENV=development
 DEBUG=true

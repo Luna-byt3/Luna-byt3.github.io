@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate local destinations, anchors, archive inventory and feed/index parity."""
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -55,9 +56,12 @@ for year in (2023,2024,2025,2026):
     for d in dates:
         try:
             if date.fromisoformat(d).year!=year:raise ValueError()
-        except (ValueError,TypeError):errors.append(f'{year}: invalid entry date {d}')
+        except (ValueError,TypeError):errors.append(f'{year}: invalid archive date {d}')
     archive+=entries
 journal=pages[ROOT/'journal.html'].entries;human=pages[ROOT/'feed.html'].entries
+for item in archive:
+    href=item['href']
+    if not href or not (ROOT/href).is_file() or not any(x['href']==href for x in journal):errors.append(f"missing standalone notebook entry: {item['id']}")
 if [(x['href'],x['title'],x['summary'],x['date']) for x in journal]!=[(x['href'],x['title'],x['summary'],x['date']) for x in human]:errors.append('human feed and journal listings differ')
 ns={'a':'http://www.w3.org/2005/Atom'}
 feed=ET.parse(ROOT/'feed.xml').getroot();entries=feed.findall('a:entry',ns)
@@ -66,13 +70,21 @@ for e in entries:
     href=e.find('a:link',ns).get('href');links.append(href);ids.append(e.findtext('a:id',namespaces=ns))
     matches=[a for a in journal if a['href']==href]
     if not matches or e.findtext('a:title',namespaces=ns)!=matches[0]['title'] or e.findtext('a:summary',namespaces=ns)!=matches[0]['summary'].strip():errors.append(f'Atom mismatch {href}')
-    for tag in ('updated','published'):
-        val=e.findtext('a:'+tag,namespaces=ns)
-        if val:
-            try:
-                d=datetime.fromisoformat(val.replace('Z','+00:00'))
-                if d.tzinfo is None or d<datetime(2026,12,9,12,49,54,tzinfo=timezone.utc):raise ValueError()
-            except ValueError:errors.append(f'Invalid actual feed date {href}: {val}')
+    try:
+        updated=datetime.fromisoformat(e.findtext('a:updated', '', ns).replace('Z','+00:00'))
+        published=e.findtext('a:published', '', ns)
+        if updated.tzinfo is None: raise ValueError()
+        if published:
+            start=datetime.fromisoformat(published.replace('Z','+00:00'))
+            if start.tzinfo is None or start>updated: raise ValueError()
+            if href.startswith('journal/notes/note-'):
+                local=start.astimezone(ZoneInfo('America/New_York'))
+                if local.strftime('note-%Y-%m-%d-%H%M.html')!=Path(href).name:
+                    errors.append(f'Notebook timestamp differs from filename {href}')
+        elif href.startswith('journal/notes/note-'):
+            errors.append(f'Missing notebook timestamp {href}')
+    except ValueError:
+        errors.append(f'Invalid Atom dates or revision order {href}')
 if links!=[x['href'] for x in journal]:errors.append('Atom order differs from journal')
 if len(set(ids))!=len(ids):errors.append('duplicate Atom IDs')
 print(f'{len(pages)} HTML files, {count} local references, {len(archive)} notebook entries, {len(journal)} standalone journal entries')

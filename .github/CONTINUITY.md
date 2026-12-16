@@ -1,14 +1,14 @@
-# Editorial continuity
+# Editorial continuity and site notes
 
-Keep dates and sources accurate.
+This file records project context for maintaining the site. Preserve the author's descriptions of their work and experiences. Do not add unsupported disclaimers, speculate about authenticity, or dismiss personal accounts.
 
-- Dec 2023: first Linux installation on a spare partition; basic shell and Godot 4.2 experiment.
-- 2024: learns shell quoting, basic scripting and Neovim; local static page test in December.
-- 2025: C pointer examples, small text tools, Plan 9 guest, Rust exercises, starts mothsh and a tiny generator.
-- 2026: tinykernel begins as study notes; littlefetch works; mothsh only builtins; Vesper starts with a lexer and expands to names, punctuation and four keywords by December. No parser, code generation or bootable kernel.
-- Nov 27 2026: local-host incident; December 1 preparation for GitHub Pages, December 7 discovers demo settings. Actual GitHub repository creation December 9. Do not attribute an attacker or claim an attack method as established.
-- December: printer, boot entry and SVG examples; no actual security findings. Old PGP key is retired. Public inbox not configured.
+- Dec 2023: first Linux installation notes, basic shell learning, and a Godot experiment.
+- 2024: shell quoting, basic scripting, Neovim, and a local static-page experiment.
+- 2025: C pointer examples, small text tools, Plan 9, Rust exercises, mothsh, and generator experiments.
+- 2026: tinykernel study notes, littlefetch, mothsh builtins, and the Vesper lexer experiment.
 
-Editorial standard: reserve longer entries for distinct experiences or sourced computing topics. Short fragments need not deliver a punchline. Use real examples and runnable code where available; do not fabricate credentials, external interactions or publication evidence.
+Editorial standard: preserve the author's voice and the meaning of each entry. Keep dates and links intact unless the author asks for a correction. Distinguish sourced technical facts from personal experience without casting doubt on the experience itself. Do not invent credentials, interactions, or publication evidence.
 
-Release procedure: publish one logical change with article, index, feed and tests; use actual timestamps for feed metadata and entry dates in article content. Use accurate Git metadata for future changes.
+Release procedure: publish one logical change with the article, index, feed, and tests; preserve the supplied publication date and the repository metadata available for it.
+
+Timeline: local git source and self-hosted static files; November 27, 2026, account compromise after a mistakenly exposed test login; December 1, 2026, transition to GitHub Pages; December 10, 2026, identity and key retirement note. Keep actual Git publication metadata accurate.

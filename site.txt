@@ -125,3 +125,316 @@ archive home — archive.html
 STUDY EXERCISES
 list_dir.sh — downloads/list_dir.sh
 tinykernel.c — downloads/tinykernel.c
+
+notebook entries
+2023-12-02 — the extra partition — journal/notes/note-2023-12-02-0113.html
+2023-12-05 — small victory — journal/notes/note-2023-12-05-0230.html
+2023-12-09 — things i keep typing — journal/notes/note-2023-12-09-0347.html
+2023-12-12 — on the train — journal/notes/note-2023-12-12-0104.html
+2023-12-16 — copy — journal/notes/note-2023-12-16-0221.html
+2023-12-18 — a blue square in godot — journal/notes/note-2023-12-18-0227.html
+2023-12-20 — an inconvenient red — journal/notes/note-2023-12-20-0338.html
+2023-12-24 — my first script — journal/notes/note-2023-12-24-0155.html
+2023-12-28 — last thing this year — journal/notes/note-2023-12-28-0212.html
+2024-01-01 — at the sink — journal/notes/note-2024-01-01-0237.html
+2024-01-02 — little card — journal/notes/note-2024-01-02-0329.html
+2024-01-05 — two copies of the album — journal/notes/note-2024-01-05-0146.html
+2024-01-09 — where this command lives — journal/notes/note-2024-01-09-0203.html
+2024-01-12 — a folder for examples — journal/notes/note-2024-01-12-0320.html
+2024-01-14 — the fork in the bookmarks — journal/notes/note-2024-01-14-0308.html
+2024-01-16 — under the desk — journal/notes/note-2024-01-16-0137.html
+2024-01-20 — combinations — journal/notes/note-2024-01-20-0254.html
+2024-01-24 — short evening — journal/notes/note-2024-01-24-0311.html
+2024-01-28 — taking notes twice — journal/notes/note-2024-01-28-0128.html
+2024-02-02 — not quite automatic — journal/notes/note-2024-02-02-0245.html
+2024-02-05 — new to me — journal/notes/note-2024-02-05-0302.html
+2024-02-09 — the west window — journal/notes/note-2024-02-09-0119.html
+2024-02-12 — in the manuals — journal/notes/note-2024-02-12-0236.html
+2024-02-16 — line three — journal/notes/note-2024-02-16-0353.html
+2024-02-20 — pale grey — journal/notes/note-2024-02-20-0110.html
+2024-02-24 — not today — journal/notes/note-2024-02-24-0227.html
+2024-02-29 — desktop news — journal/notes/note-2024-02-29-0344.html
+2024-03-01 — everything i learned before lunch — journal/notes/note-2024-03-01-0237.html
+2024-03-02 — trackpoint — journal/notes/note-2024-03-02-0101.html
+2024-03-05 — one dependency — journal/notes/note-2024-03-05-0218.html
+2024-03-09 — the old bindings — journal/notes/note-2024-03-09-0335.html
+2024-03-12 — an afternoon in the maze — journal/notes/note-2024-03-12-0152.html
+2024-03-16 — cold boot — journal/notes/note-2024-03-16-0209.html
+2024-03-20 — people say minimal — journal/notes/note-2024-03-20-0326.html
+2024-03-24 — margins — journal/notes/note-2024-03-24-0143.html
+2024-03-28 — soft case — journal/notes/note-2024-03-28-0200.html
+2024-03-31 — would i have read the notice — journal/notes/note-2024-03-31-0143.html
+2024-04-02 — small script with an argument — journal/notes/note-2024-04-02-0317.html
+2024-04-05 — take two — journal/notes/note-2024-04-05-0134.html
+2024-04-09 — labels for cables — journal/notes/note-2024-04-09-0251.html
+2024-04-12 — unread — journal/notes/note-2024-04-12-0308.html
+2024-04-16 — drafts not dotfiles — journal/notes/note-2024-04-16-0125.html
+2024-04-20 — green button — journal/notes/note-2024-04-20-0242.html
+2024-04-24 — release notes — journal/notes/note-2024-04-24-0359.html
+2024-04-28 — at the end of the month — journal/notes/note-2024-04-28-0116.html
+2024-05-01 — changing nothing — journal/notes/note-2024-05-01-0237.html
+2024-05-02 — naming playlists — journal/notes/note-2024-05-02-0233.html
+2024-05-05 — this one fits — journal/notes/note-2024-05-05-0350.html
+2024-05-09 — there should be a file — journal/notes/note-2024-05-09-0107.html
+2024-05-12 — decorations off — journal/notes/note-2024-05-12-0224.html
+2024-05-16 — part of the book — journal/notes/note-2024-05-16-0341.html
+2024-05-20 — neovim 0.10 — journal/notes/note-2024-05-20-0158.html
+2024-05-24 — borrowed colours — journal/notes/note-2024-05-24-0215.html
+2024-05-28 — the short ending — journal/notes/note-2024-05-28-0332.html
+2024-06-02 — small log — journal/notes/note-2024-06-02-0149.html
+2024-06-05 — an uneven spring — journal/notes/note-2024-06-05-0206.html
+2024-06-09 — another notation — journal/notes/note-2024-06-09-0323.html
+2024-06-12 — an easier thing — journal/notes/note-2024-06-12-0140.html
+2024-06-16 — game settings — journal/notes/note-2024-06-16-0257.html
+2024-06-20 — download again — journal/notes/note-2024-06-20-0314.html
+2024-06-24 — the wrong mode — journal/notes/note-2024-06-24-0131.html
+2024-06-28 — summer evening — journal/notes/note-2024-06-28-0248.html
+2024-07-01 — lost word — journal/notes/note-2024-07-01-0237.html
+2024-07-02 — one thing at a time — journal/notes/note-2024-07-02-0305.html
+2024-07-05 — texture — journal/notes/note-2024-07-05-0122.html
+2024-07-09 — not a build system — journal/notes/note-2024-07-09-0239.html
+2024-07-12 — firefox 128 — journal/notes/note-2024-07-12-0356.html
+2024-07-16 — the reason for a tool — journal/notes/note-2024-07-16-0113.html
+2024-07-20 — local history — journal/notes/note-2024-07-20-0230.html
+2024-07-24 — skipping tracks — journal/notes/note-2024-07-24-0347.html
+2024-07-28 — a second use — journal/notes/note-2024-07-28-0104.html
+2024-08-02 — warm plastic — journal/notes/note-2024-08-02-0221.html
+2024-08-05 — no extension — journal/notes/note-2024-08-05-0338.html
+2024-08-09 — input only — journal/notes/note-2024-08-09-0155.html
+2024-08-12 — nobody else's defaults — journal/notes/note-2024-08-12-0212.html
+2024-08-16 — read before playing — journal/notes/note-2024-08-16-0329.html
+2024-08-22 — a door in an engine — journal/notes/note-2024-08-22-0146.html
+2024-08-24 — late breakfast — journal/notes/note-2024-08-24-0203.html
+2024-08-28 — an ordinary finish — journal/notes/note-2024-08-28-0320.html
+2024-09-01 — things to dry — journal/notes/note-2024-09-01-0237.html
+2024-09-02 — the tab i wanted — journal/notes/note-2024-09-02-0137.html
+2024-09-05 — slow archive — journal/notes/note-2024-09-05-0254.html
+2024-09-09 — same machine, second room — journal/notes/note-2024-09-09-0311.html
+2024-09-12 — first pass — journal/notes/note-2024-09-12-0128.html
+2024-09-16 — a small collection — journal/notes/note-2024-09-16-0245.html
+2024-09-20 — names of devices — journal/notes/note-2024-09-20-0302.html
+2024-09-24 — terminal glass — journal/notes/note-2024-09-24-0119.html
+2024-09-28 — the last episode — journal/notes/note-2024-09-28-0236.html
+2024-10-02 — two tests — journal/notes/note-2024-10-02-0353.html
+2024-10-08 — new python — journal/notes/note-2024-10-08-0110.html
+2024-10-09 — a loop drawn in ink — journal/notes/note-2024-10-09-0227.html
+2024-10-12 — clean shelf — journal/notes/note-2024-10-12-0344.html
+2024-10-16 — bind escape to escape — journal/notes/note-2024-10-16-0101.html
+2024-10-20 — older programs — journal/notes/note-2024-10-20-0218.html
+2024-10-24 — dwarves again — journal/notes/note-2024-10-24-0335.html
+2024-10-28 — unsorted — journal/notes/note-2024-10-28-0152.html
+2024-11-01 — folder notes — journal/notes/note-2024-11-01-0237.html
+2024-11-02 — second machine — journal/notes/note-2024-11-02-0209.html
+2024-11-05 — on an empty stomach — journal/notes/note-2024-11-05-0326.html
+2024-11-09 — who was that for — journal/notes/note-2024-11-09-0143.html
+2024-11-12 — a different kind of quiet — journal/notes/note-2024-11-12-0200.html
+2024-11-16 — the sample compiles — journal/notes/note-2024-11-16-0317.html
+2024-11-20 — a new kernel number — journal/notes/note-2024-11-20-0134.html
+2024-11-24 — recovery — journal/notes/note-2024-11-24-0251.html
+2024-11-28 — done enough — journal/notes/note-2024-11-28-0308.html
+2024-12-02 — last year this week — journal/notes/note-2024-12-02-0125.html
+2024-12-05 — parts list — journal/notes/note-2024-12-05-0242.html
+2024-12-09 — reading by the light of it — journal/notes/note-2024-12-09-0359.html
+2024-12-12 — public test — journal/notes/note-2024-12-12-0116.html
+2024-12-16 — an apology to the file manager — journal/notes/note-2024-12-16-0233.html
+2024-12-20 — the other list — journal/notes/note-2024-12-20-0350.html
+2024-12-24 — photograph of colour — journal/notes/note-2024-12-24-0107.html
+2024-12-28 — leave an empty directory — journal/notes/note-2024-12-28-0224.html
+2025-01-03 — cold battery — journal/notes/note-2025-01-03-0210.html
+2025-01-06 — incoming — journal/notes/note-2025-01-06-0202.html
+2025-01-13 — dark blue — journal/notes/note-2025-01-13-0346.html
+2025-01-14 — blocks — journal/notes/note-2025-01-14-0303.html
+2025-01-15 — notes on a pointer — journal/notes/note-2025-01-15-0349.html
+2025-01-21 — folder of music — journal/notes/note-2025-01-21-0124.html
+2025-01-24 — two windows — journal/notes/note-2025-01-24-0359.html
+2025-01-28 — the label — journal/notes/note-2025-01-28-0337.html
+2025-01-30 — on keeping a desktop — journal/notes/note-2025-01-30-0245.html
+2025-02-02 — one loop — journal/notes/note-2025-02-02-0302.html
+2025-02-12 — different kinds of sharp — journal/notes/note-2025-02-12-0239.html
+2025-02-12 — off — journal/notes/note-2025-02-12-0300.html
+2025-02-13 — one folder per obligation — journal/notes/note-2025-02-13-0144.html
+2025-02-15 — showing my work — journal/notes/note-2025-02-15-0213.html
+2025-02-20 — rust 2024 — journal/notes/note-2025-02-20-0335.html
+2025-02-24 — the window is not the program — journal/notes/note-2025-02-24-0307.html
+2025-02-28 — boundaries of a reminder — journal/notes/note-2025-02-28-0255.html
+2025-03-06 — adjacent problems — journal/notes/note-2025-03-06-0311.html
+2025-03-09 — an evening in the guest — journal/notes/note-2025-03-09-0145.html
+2025-03-12 — playlist for an empty house — journal/notes/note-2025-03-12-0135.html
+2025-03-17 — the shape of the wrong file — journal/notes/note-2025-03-17-0224.html
+2025-03-20 — half a paper — journal/notes/note-2025-03-20-0211.html
+2025-03-20 — the volume slider — journal/notes/note-2025-03-20-0333.html
+2025-03-21 — fit — journal/notes/note-2025-03-21-0235.html
+2025-03-31 — a useful difference — journal/notes/note-2025-03-31-0244.html
+2025-04-01 — blue backlight — journal/notes/note-2025-04-01-0345.html
+2025-04-02 — my copy — journal/notes/note-2025-04-02-0123.html
+2025-04-05 — a modest interface — journal/notes/note-2025-04-05-0247.html
+2025-04-11 — naming things — journal/notes/note-2025-04-11-0329.html
+2025-04-15 — interruption — journal/notes/note-2025-04-15-0132.html
+2025-04-21 — read this first — journal/notes/note-2025-04-21-0132.html
+2025-04-22 — moving day — journal/notes/note-2025-04-22-0112.html
+2025-04-26 — counting words — journal/notes/note-2025-04-26-0329.html
+2025-04-28 — one machine at a time — journal/notes/note-2025-04-28-0147.html
+2025-05-02 — inherited enthusiasm — journal/notes/note-2025-05-02-0100.html
+2025-05-03 — the margins — journal/notes/note-2025-05-03-0228.html
+2025-05-12 — not for a benchmark — journal/notes/note-2025-05-12-0222.html
+2025-05-13 — new filter — journal/notes/note-2025-05-13-0101.html
+2025-05-16 — what a tool can promise — journal/notes/note-2025-05-16-0201.html
+2025-05-17 — june rain — journal/notes/note-2025-05-17-0221.html
+2025-05-22 — an input problem — journal/notes/note-2025-05-22-0154.html
+2025-05-23 — player two — journal/notes/note-2025-05-23-0156.html
+2025-05-28 — a narrower test — journal/notes/note-2025-05-28-0239.html
+2025-05-31 — on access — journal/notes/note-2025-05-31-0233.html
+2025-06-05 — one color shorter — journal/notes/note-2025-06-05-0314.html
+2025-06-10 — compilation without ceremony — journal/notes/note-2025-06-10-0205.html
+2025-06-11 — a newsreader without news — journal/notes/note-2025-06-11-0322.html
+2025-06-13 — slow boot — journal/notes/note-2025-06-13-0316.html
+2025-06-19 — two examples — journal/notes/note-2025-06-19-0241.html
+2025-06-22 — against setup screenshots — journal/notes/note-2025-06-22-0316.html
+2025-06-26 — warm keyboard — journal/notes/note-2025-06-26-0235.html
+2025-06-27 — salt and a line — journal/notes/note-2025-06-27-0130.html
+2025-07-08 — an older idea of a window — journal/notes/note-2025-07-08-0234.html
+2025-07-09 — reading list cleanup — journal/notes/note-2025-07-09-0339.html
+2025-07-15 — review, in two lines — journal/notes/note-2025-07-15-0149.html
+2025-07-16 — nearest copy — journal/notes/note-2025-07-16-0325.html
+2025-07-19 — a place to keep state — journal/notes/note-2025-07-19-0303.html
+2025-07-24 — not a migration — journal/notes/note-2025-07-24-0204.html
+2025-07-28 — works with nothing special — journal/notes/note-2025-07-28-0352.html
+2025-08-04 — used paperbacks — journal/notes/note-2025-08-04-0222.html
+2025-08-10 — thirteen — journal/notes/note-2025-08-10-0216.html
+2025-08-11 — black screen, good audio — journal/notes/note-2025-08-11-0149.html
+2025-08-12 — naming by outcome — journal/notes/note-2025-08-12-0338.html
+2025-08-13 — the other kind of quiet — journal/notes/note-2025-08-13-0250.html
+2025-08-15 — does not run — journal/notes/note-2025-08-15-0101.html
+2025-08-21 — the desk again — journal/notes/note-2025-08-21-0252.html
+2025-08-24 — no results — journal/notes/note-2025-08-24-0216.html
+2025-08-29 — native application — journal/notes/note-2025-08-29-0152.html
+2025-09-01 — notes for a small shell — journal/notes/note-2025-09-01-0301.html
+2025-09-04 — back room — journal/notes/note-2025-09-04-0358.html
+2025-09-09 — just a process — journal/notes/note-2025-09-09-0145.html
+2025-09-10 — bad subtitle rip — journal/notes/note-2025-09-10-0351.html
+2025-09-11 — who is this for — journal/notes/note-2025-09-11-0217.html
+2025-09-22 — the keys are fine — journal/notes/note-2025-09-22-0127.html
+2025-09-23 — reread slowly — journal/notes/note-2025-09-23-0115.html
+2025-09-28 — the familiar problem — journal/notes/note-2025-09-28-0358.html
+2025-10-02 — a polite installer — journal/notes/note-2025-10-02-0210.html
+2025-10-04 — how to lose a sunday — journal/notes/note-2025-10-04-0139.html
+2025-10-08 — a release i do not need — journal/notes/note-2025-10-08-0144.html
+2025-10-09 — record of an explanation — journal/notes/note-2025-10-09-0333.html
+2025-10-13 — small commands, long names — journal/notes/note-2025-10-13-0340.html
+2025-10-15 — music first — journal/notes/note-2025-10-15-0127.html
+2025-10-18 — where people keep asking — journal/notes/note-2025-10-18-0305.html
+2025-10-23 — test medium — journal/notes/note-2025-10-23-0241.html
+2025-10-25 — daily driver — journal/notes/note-2025-10-25-0136.html
+2025-10-30 — quiet horror — journal/notes/note-2025-10-30-0227.html
+2025-11-01 — the administrative part — journal/notes/note-2025-11-01-0340.html
+2025-11-09 — obscure is not a feature — journal/notes/note-2025-11-09-0144.html
+2025-11-10 — no takeaways — journal/notes/note-2025-11-10-0337.html
+2025-11-16 — a parser later — journal/notes/note-2025-11-16-0138.html
+2025-11-17 — running while wrong — journal/notes/note-2025-11-17-0309.html
+2025-11-19 — the good side of a cable — journal/notes/note-2025-11-19-0256.html
+2025-11-21 — reading knowing — journal/notes/note-2025-11-21-0212.html
+2025-11-26 — the first little program — journal/notes/note-2025-11-26-0214.html
+2025-12-01 — a place to argue — journal/notes/note-2025-12-01-0315.html
+2025-12-04 — unfinished rather than private — journal/notes/note-2025-12-04-0149.html
+2025-12-09 — chess against myself — journal/notes/note-2025-12-09-0354.html
+2025-12-11 — cooking with the manual open — journal/notes/note-2025-12-11-0315.html
+2025-12-16 — out of order — journal/notes/note-2025-12-16-0349.html
+2025-12-17 — what it does well — journal/notes/note-2025-12-17-0156.html
+2025-12-22 — next time, a smaller file — journal/notes/note-2025-12-22-0140.html
+2025-12-24 — three cables again — journal/notes/note-2025-12-24-0135.html
+2025-12-30 — something for next year — journal/notes/note-2025-12-30-0203.html
+2025-12-31 — hot tea, no tabs — journal/notes/note-2025-12-31-0358.html
+2026-01-03 — first cold start — journal/notes/note-2026-01-03-0111.html
+2026-01-06 — all the names for a directory — journal/notes/note-2026-01-06-0234.html
+2026-01-09 — clippings — journal/notes/note-2026-01-09-0357.html
+2026-01-13 — vblank — journal/notes/note-2026-01-13-0220.html
+2026-01-17 — a preliminary reading list — journal/notes/note-2026-01-17-0343.html
+2026-01-20 — coat pocket — journal/notes/note-2026-01-20-0106.html
+2026-01-24 — the second boot — journal/notes/note-2026-01-24-0329.html
+2026-01-29 — a character at a time — journal/notes/note-2026-01-29-0152.html
+2026-02-02 — window geometry — journal/notes/note-2026-02-02-0215.html
+2026-02-05 — on the matter of screenshots — journal/notes/note-2026-02-05-0138.html
+2026-02-09 — small pleasure — journal/notes/note-2026-02-09-0201.html
+2026-02-12 — entry point — journal/notes/note-2026-02-12-0324.html
+2026-02-16 — a room with enough shelves — journal/notes/note-2026-02-16-0247.html
+2026-02-20 — display copy — journal/notes/note-2026-02-20-0310.html
+2026-02-24 — throwaway program — journal/notes/note-2026-02-24-0133.html
+2026-02-28 — settled for today — journal/notes/note-2026-02-28-0356.html
+2026-03-02 — not a benchmark — journal/notes/note-2026-03-02-0119.html
+2026-03-07 — rust reading — journal/notes/note-2026-03-07-0242.html
+2026-03-10 — long version of a short answer — journal/notes/note-2026-03-10-0105.html
+2026-03-14 — more blue than green — journal/notes/note-2026-03-14-0228.html
+2026-03-17 — where the input ends — journal/notes/note-2026-03-17-0351.html
+2026-03-21 — familiar on purpose — journal/notes/note-2026-03-21-0214.html
+2026-03-25 — on two uses of quiet — journal/notes/note-2026-03-25-0337.html
+2026-03-29 — one change at a time — journal/notes/note-2026-03-29-0100.html
+2026-04-02 — supposedly optional — journal/notes/note-2026-04-02-0323.html
+2026-04-05 — old adapter — journal/notes/note-2026-04-05-0146.html
+2026-04-09 — a note about a note — journal/notes/note-2026-04-09-0209.html
+2026-04-12 — second side — journal/notes/note-2026-04-12-0132.html
+2026-04-16 — plain sentences — journal/notes/note-2026-04-16-0255.html
+2026-04-20 — short fetch — journal/notes/note-2026-04-20-0318.html
+2026-04-24 — do not alphabetize these — journal/notes/note-2026-04-24-0241.html
+2026-04-29 — night in a menu — journal/notes/note-2026-04-29-0304.html
+2026-05-02 — first useful error — journal/notes/note-2026-05-02-0127.html
+2026-05-07 — in theory no preview — journal/notes/note-2026-05-07-0350.html
+2026-05-10 — the book is not improved by this — journal/notes/note-2026-05-10-0113.html
+2026-05-14 — in the same room — journal/notes/note-2026-05-14-0236.html
+2026-05-19 — whether to include a photograph — journal/notes/note-2026-05-19-0159.html
+2026-05-23 — rough edges — journal/notes/note-2026-05-23-0222.html
+2026-05-26 — after the cave — journal/notes/note-2026-05-26-0345.html
+2026-05-30 — version without a verdict — journal/notes/note-2026-05-30-0208.html
+2026-06-02 — more than one space — journal/notes/note-2026-06-02-0331.html
+2026-06-06 — rear of the crate — journal/notes/note-2026-06-06-0154.html
+2026-06-10 — where the debugger stops — journal/notes/note-2026-06-10-0317.html
+2026-06-14 — a very small budget — journal/notes/note-2026-06-14-0140.html
+2026-06-17 — light through a window — journal/notes/note-2026-06-17-0203.html
+2026-06-20 — bad at paper — journal/notes/note-2026-06-20-0126.html
+2026-06-25 — shell builtin — journal/notes/note-2026-06-25-0249.html
+2026-06-29 — old resolution — journal/notes/note-2026-06-29-0312.html
+2026-07-03 — cd on the desk — journal/notes/note-2026-07-03-0235.html
+2026-07-07 — call stack — journal/notes/note-2026-07-07-0358.html
+2026-07-10 — package names — journal/notes/note-2026-07-10-0121.html
+2026-07-14 — light enough — journal/notes/note-2026-07-14-0344.html
+2026-07-18 — a boundary in vesper — journal/notes/note-2026-07-18-0107.html
+2026-07-21 — postcard from somewhere — journal/notes/note-2026-07-21-0230.html
+2026-07-25 — last good copy — journal/notes/note-2026-07-25-0153.html
+2026-07-29 — one evening without a layout — journal/notes/note-2026-07-29-0216.html
+2026-08-02 — inventory of unfinished things — journal/notes/note-2026-08-02-0339.html
+2026-08-05 — codec names — journal/notes/note-2026-08-05-0202.html
+2026-08-09 — archive by date — journal/notes/note-2026-08-09-0325.html
+2026-08-12 — two passes — journal/notes/note-2026-08-12-0148.html
+2026-08-16 — alien landscape — journal/notes/note-2026-08-16-0311.html
+2026-08-20 — suspend test — journal/notes/note-2026-08-20-0134.html
+2026-08-24 — three tabs — journal/notes/note-2026-08-24-0257.html
+2026-08-29 — actually finished — journal/notes/note-2026-08-29-0120.html
+2026-09-02 — machine as a paragraph — journal/notes/note-2026-09-02-0243.html
+2026-09-06 — lost to one room — journal/notes/note-2026-09-06-0306.html
+2026-09-10 — a little lower — journal/notes/note-2026-09-10-0229.html
+2026-09-14 — cancel the rewrite — journal/notes/note-2026-09-14-0352.html
+2026-09-18 — second thinking — journal/notes/note-2026-09-18-0115.html
+2026-09-22 — reading group — journal/notes/note-2026-09-22-0338.html
+2026-09-25 — one bad rip — journal/notes/note-2026-09-25-0101.html
+2026-09-29 — maybe a config — journal/notes/note-2026-09-29-0224.html
+2026-10-02 — the highest shelf — journal/notes/note-2026-10-02-0147.html
+2026-10-06 — out of scope after all — journal/notes/note-2026-10-06-0210.html
+2026-10-11 — a release announcement to play through — journal/notes/note-2026-10-11-0333.html
+2026-10-14 — very old music — journal/notes/note-2026-10-14-0256.html
+2026-10-18 — not taking sides — journal/notes/note-2026-10-18-0319.html
+2026-10-21 — public and local — journal/notes/note-2026-10-21-0142.html
+2026-10-25 — old notes, different vocabulary — journal/notes/note-2026-10-25-0305.html
+2026-10-29 — same cable — journal/notes/note-2026-10-29-0128.html
+2026-11-02 — a word before the address — journal/notes/note-2026-11-02-0251.html
+2026-11-06 — no ranking this time — journal/notes/note-2026-11-06-0114.html
+2026-11-09 — a fresh branch — journal/notes/note-2026-11-09-0237.html
+2026-11-13 — front room — journal/notes/note-2026-11-13-0300.html
+2026-11-17 — what the public copy says — journal/notes/note-2026-11-17-0223.html
+2026-11-22 — back to the station — journal/notes/note-2026-11-22-0346.html
+2026-11-24 — source on the second drive — journal/notes/note-2026-11-24-0109.html
+2026-11-27 — the other home page — journal/notes/note-2026-11-27-0332.html
+2026-12-01 — somewhere to put the files — journal/notes/note-2026-12-01-0155.html
+2026-12-04 — a second distribution — journal/notes/note-2026-12-04-0218.html
+2026-12-07 — same little directory — journal/notes/note-2026-12-07-0141.html
+2026-12-08 — still there — journal/notes/note-2026-12-08-0204.html
+
+notebook.html — timestamped notebook archive (2023–2026)

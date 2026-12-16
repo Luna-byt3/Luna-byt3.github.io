@@ -10,16 +10,17 @@ Seasonal decoration uses CSS only. Each HTML document has its own settings view 
 
 The Pages workflow rebuilds on pushes to main, daily, or on manual dispatch. The build script is in .github and is not served. No browser scripts or persistent settings are added. If scheduled workflows are disabled after repository inactivity, re-enable them in Actions. The committed files default to winter; other defaults are applied to the deployed copy only.
 
-## Journal archive and publication history
+## Journal archive and publication dates
 
-LunaByte is a personal computing journal. See the [archive](archive.html).
+The [journal archive](archive.html) contains entries dated from December 2023 through 2026. Each notebook entry has a standalone page; year pages preserve the old fragment links. The journal and feed index all entries. The Atom feed provides the site's current feed and uses the same entry links.
 
-A new regular publication should land on main as one coherent change: stage the article, home and journal listings, Atom item, and any other index links; check chronology, links, and source/summary parity; deploy the resulting single commit. Use accurate Git metadata for future changes.
+A new publication should land on main as one coherent change: stage the article, home and journal listings, Atom item, and any other index links; check chronology, links, and source/summary parity; deploy the resulting commit. Preserve the supplied entry dates and record actual publication and revision times accurately. See the [colophon](colophon.html#journal-archive) for the archive date convention.
 
-## Editorial revision
-The notebook pages use date-only entry dates; existing fragment identifiers are retained for compatibility. Longer entries are indexed on each year page. Short fragments and standalone journal essays overlap by design. Atom timestamps record revisions and `published` is included only where the first public repository appearance is known. The offline archive is rebuilt with the seasonal deployment script.
+## Site maintenance
+
+The notebook pages use date-only entry dates; existing fragment identifiers are retained for compatibility. Longer entries are indexed on each year page. Notebook entries and standalone journal essays are individually addressable. The offline archive is rebuilt with the seasonal deployment script.
 
 Run `python3 .github/check_site.py` from the repository root for link, archive and feed validation, and `python3 -m unittest discover -s .github/tests` for the downloadable Python and shell examples. The Rust example requires `rustc`; the C example requires a C compiler.
 
-## Archive edition
-See [PUBLICATION-NOTES.md](PUBLICATION-NOTES.md) for the archive timeline.
+
+The combined notebook archive is available at `notebook.html`; it links all 309 dated short entries and the 31 long-form journal pages.
